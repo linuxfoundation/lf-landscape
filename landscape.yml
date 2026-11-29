@@ -27599,7 +27599,7 @@ landscape:
             name: Agent Field (member)
             homepage_url: https://agentfield.ai/
             logo: agent_field_member.svg
-            description: Run a team of coding agents from one terminal. Open source, any model, one-line install.
+            description: Everything a frontier lab ships, except the model. WorkAF, CodeAF and AgentField, open source, on your model, in your cloud.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
