@@ -9148,7 +9148,12 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001IV44JQAT
               annotations:
                 project_org: https://github.com/helm
-            additional_repos: []
+            additional_repos:
+              - repo_url: https://github.com/helm/chartmuseum
+              - repo_url: https://github.com/helm/community
+              - repo_url: https://github.com/helm/chart-testing
+              - repo_url: https://github.com/helm/helm-www
+              - repo_url: https://github.com/helm/chart-releaser
           - item:
             name: Hiero
             homepage_url: https://github.com/LFDT-Hiero
@@ -38516,7 +38521,12 @@ landscape:
             name: Matter Labs (member)
             homepage_url: https://matterlabs.dev/
             logo: matter_labs_member.svg
-            description: Our team of world-class engineers, researchers, and technical experts are redefining the limits of blockchain scalability with cutting-edge ZK cryptography. We believe that ZK is the most viable technology to enable the mainstream adoption of public blockchains.
+            description: |-
+              Our team of world-class engineers, researchers, and technical experts are redefining the limits of blockchain scalability with cutting-edge ZK cryptography. We believe that ZK is the most viable technology to enable the mainstream adoption of public blockchains.
+
+              --- Merged Data:
+
+              Matter Labs is scaling Ethereum with zero knowledge proofs, enabling mainstream adoption of cryptocurrencies.
             second_path:
               - Project Membership / LF Decentralized Trust
               - Project Membership / The Linux Foundation
@@ -44369,11 +44379,10 @@ landscape:
             name: stackgenie (member)
             homepage_url: https://stackgenie.io/
             logo: stackgenie_member.svg
-            description: stackgenie
+            description: 'Stackgenie is a specialist cloud-native engineering consultancy, founded in 2020 and headquartered in New York, with teams in London, Dubai and Thiruvananthapuram. Cloud native is our entire practice: we design, migrate, run and support Kubernetes platforms on EKS, GKE, AKS and on-premise, along with the ecosystem around them, including service mesh (Istio, Linkerd), observability (Prometheus, Grafana), GitOps and CI/CD (Argo CD, Jenkins), policy (Kyverno) and platform engineering (Backstage, Crossplane, Terraform). We work as consultants, as enterprise support, or as a managed service on a monthly retainer, for teams in the US, UK, UAE and India.'
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/stackgenie
             twitter: https://twitter.com/stackgenie_io
             extra:
               linkedin_url: https://www.linkedin.com/company/stackgenie
