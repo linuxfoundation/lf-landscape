@@ -3903,25 +3903,6 @@ landscape:
                 - name: Charter
                   url: https://github.com/openmainframeproject/foundation/raw/main/project_charters/cobol-programming-course_charter.pdf
           - item:
-            name: COBOL Working Group
-            homepage_url: https://openmainframeproject.org/our-projects/working-groups/cobol-working-group/
-            logo: cobol_working_group.svg
-            description: The COBOL Working Group aims to promote the language by changing its perception and making materials more accessible to help more developers and students learn it on their mainframe journey.
-            second_path:
-              - Project Group / Open Mainframe Project (OMP)
-              - Industry / Cross-Industry
-              - Technology Sector / Web & Application Development
-            repo_url: https://github.com/openmainframeproject/wg-cobol
-            crunchbase: https://www.crunchbase.com/organization/linux-foundation
-            extra:
-              accepted: '2020-07-09'
-              lfx_slug: cobol-working-group
-              other_links:
-                - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/cobol-working-group
-                - name: iCal
-                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001IkUvlQAF
-          - item:
             name: COCONUT-SVSM
             homepage_url: https://coconut-svsm.dev/
             logo: coconut_svsm.svg
@@ -5177,9 +5158,9 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001KWgbLQAT
           - item:
             name: Dailies Notes Assistant
-            homepage_url: https://github.com/AcademySoftwareFoundation/dna
+            homepage_url: http://dna.aswf.io/
             logo: dailies_notes_assistant.svg
-            description: The mission of the Project is to develop a tool designed to transcribe dailies meetings, analyze the content using an LLM, and provide a plugin system to integrate into production tracking software.
+            description: DNA is an open-source note-taking application and self-hostable backend for capturing feedback during dailies. Features that add to the core workflow include live transcription, and LLM integrations that help draft and quality-check notes. For developers, DNA's open-source backend and documented API make it a base to build on. Studios can connect review players such as RV and Hiero, or extend it into their own pipelines.
             second_path:
               - Project Group / Academy Software Foundation (ASWF)
               - Technology Sector / Visual Effects
@@ -18673,9 +18654,9 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfwaIWNogr14xuvjmY
           - item:
-            name: ORES (Open Renewal Energy Systems)
+            name: ORES (Open Renewable Energy Systems)
             homepage_url: https://lfenergy.org/projects/ores-open-renewable-energy-systems/
-            logo: ores_open_renewal_energy_systems.svg
+            logo: ores_open_renewable_energy_systems.svg
             description: Open source architecture and API specification for home solar panels, batteries, and controllers from different manufacturers to work together, so households can build and grow systems in modules.
             second_path:
               - Project Group / LF Energy (LFE)
@@ -23254,6 +23235,7 @@ landscape:
             description: To release a cloud software framework tailored for telco and edge requirements that addresses the technical challenges of the infrastructure layer of this ecosystem.  To develop a reference implementation of the cloud software framework and create a validation program for such implementations with Europe Requirements.
             second_path:
               - Project Group / Sylva Fund
+              - PMO Managed / All
               - Technology Sector / Networking & Edge
             repo_url: https://gitlab.com/sylva-projects/sylva
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
@@ -27665,13 +27647,6 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
-            name: AIERA Inc (member)
-            homepage_url: https://aiera.com/
-            logo: aiera_inc_member.svg
-            description: Aiera is a market real-time transcription solution that offers live speech-to-text transcription and search platform for all Wall Street events. It provides one-click live audio access, real-time transcription, keyword search, AI-powered Q&A, and advan...
-            second_path:
-              - Project Membership / The Linux Foundation
-          - item:
             name: Aikido Security (member)
             homepage_url: https://aikido.dev/
             logo: aikido_security_member.svg
@@ -29237,6 +29212,7 @@ landscape:
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+              - Project Membership / Linux Foundation Europe
             crunchbase: https://www.crunchbase.com/organization/b1-systems-gmbh
             twitter: https://twitter.com/b1systems
             extra:
@@ -29545,6 +29521,35 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/blue-medora
             extra:
               linkedin_url: https://www.linkedin.com/company/observiq
+          - item:
+            name: BitDefender (member)
+            homepage_url: https://bitdefender.com/
+            logo: bitdefender_member.svg
+            description: |-
+              Type	Private
+              Industry	Computer software
+              Founded	2001
+              Founder(s)	Florin Talpe��_��_
+              Headquarters	Bucharest, Romania
+              Area served	Computer security
+              Key people	Florin Talpe��_��_ (CEO)
+              Products	Bitdefender Antivirus Plus 2014, Bitdefender Internet Security 2014, Bitdefender Total Security 2014, Bitdefender Free Antivirus 2014
+              Services	Security
+              Subsidiaries	Germany, Spain, UK, US
+              Website	Bitdefender.com
+
+              August 29, 2014:
+              Hi Mike ��_��__
+              I believe the head count is between 500 -750 ��_��_��_ globally. But I can confirm. 
+              Thanks for the fast reply.
+
+              Kathryn
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/bitdefender
+            twitter: https://twitter.com/Bitdefender
+            extra:
+              linkedin_url: https://www.linkedin.com/company/bitdefender
           - item:
             name: Blackbox AI (member)
             homepage_url: https://blackbox.ai/
@@ -30600,6 +30605,7 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Confidential Computing Consortium (CCC)
+              - Project Membership / Open Source Security Foundation (OpenSSF)
           - item:
             name: CData Software (member)
             homepage_url: https://cdata.com/
@@ -30798,6 +30804,13 @@ landscape:
             twitter: https://twitter.com/GetSpectrum
             extra:
               linkedin_url: https://www.linkedin.com/company/spectrum
+          - item:
+            name: Chasms (member)
+            homepage_url: https://chasms.com/
+            logo: chasms_member.svg
+            description: CHASMS is a website that provides screenshots of internet applications and offers tech help since 1997. It was created to assist people and technicians in solving internet issues. The company is dedicated to helping people and is currently updating its...
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Checkly (member)
             homepage_url: https://checklyhq.com/
@@ -31905,7 +31918,6 @@ landscape:
             description: con terra specializes in providing advanced Geographic Information System (GIS) solutions that integrate spatial and non-spatial data, enabling clients to visualize and analyze complex datasets effectively.
             second_path:
               - Project Membership / The Linux Foundation
-              - Project Membership / Overture Maps Foundation Fund
             extra:
               linkedin_url: https://www.linkedin.com/company/con-terra-gmbh
           - item:
@@ -32117,6 +32129,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Camara Fund
+          - item:
+            name: Cowbell Cyber Inc (member)
+            homepage_url: https://cowbell.insure/
+            logo: cowbell_cyber_inc_member.svg
+            description: Cowbell Cyber provides SMEs with adaptive cyber insurance powered by data, AI, and continuous underwriting, offering coverage that evolves with the global threat landscape.
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: CPMC (member)
             homepage_url: https://cpmccorp.com/
@@ -32722,6 +32741,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/defense-unicorns
           - item:
+            name: Delinea Inc (member)
+            homepage_url: https://delinea.com/
+            logo: delinea_inc_member.svg
+            description: Delinea provides advanced Privileged Access Management (PAM) and identity security solutions designed to protect organizations from identity-based attacks by securing privileged access in real time across modern, hybrid enterprises.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Deloitte Consulting LLP (member)
             homepage_url: https://deloitte.com/
             logo: deloitte_consulting_llp_member.svg
@@ -32971,6 +32997,7 @@ landscape:
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+              - Project Membership / FinOps Foundation
             crunchbase: https://www.crunchbase.com/organization/devzero
             twitter: https://twitter.com/DevZeroHQ
             extra:
@@ -33355,6 +33382,15 @@ landscape:
             description: DTwo provides a secure deployment and operational framework for Model Context Protocol (MCP) servers, ensuring robust protection and management of data in various applications.
             second_path:
               - Project Membership / The Linux Foundation
+          - item:
+            name: Duboce Labs Inc. (pganalyze) (member)
+            homepage_url: https://pganalyze.com/
+            logo: duboce_labs_inc_pganalyze_member.svg
+            description: pganalyze provides a comprehensive solution for PostgreSQL performance optimization, enabling DBAs and developers to diagnose performance issues, enhance query efficiency, and receive alerts for critical database concerns through intelligent tuning adv...
+            second_path:
+              - Project Membership / Cloud Native Computing Foundation (CNCF)
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/pganalyze
           - item:
             name: Duckbill (member)
             homepage_url: https://duckbillhq.com/
@@ -33851,6 +33887,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/endorlabs
           - item:
+            name: EnduroSat (member)
+            homepage_url: https://endurosat.com/
+            logo: endurosat_member.svg
+            description: EnduroSat designs, builds, and operates exceptional NanoSats for various missions, focusing on inter-satellite connectivity and space data applications. Their Shared Satellite Service aims to provide cost-effective access to space for entrepreneurs and...
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Energy Web Foundation (member)
             homepage_url: https://energyweb.org/
             logo: energy_web_foundation_member.svg
@@ -34079,6 +34122,7 @@ landscape:
             description: eridu.ai is a technology company that specializes in artificial intelligence solutions. We provide cutting-edge AI products and services to help businesses optimize their operations and improve decision-making. Our team of experts develops custom AI al...
             second_path:
               - Project Membership / The Linux Foundation
+              - Project Membership / SONiC Fund
               - Project Membership / Ultra Ethernet Consortium Fund
           - item:
             name: esatus AG (member)
@@ -34806,6 +34850,14 @@ landscape:
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/framework-52d4
           - item:
+            name: Freexian (member)
+            homepage_url: https://freexian.com/
+            logo: freexian_member.svg
+            description: Freexian provides a range of services focused on Free Software, particularly specializing in Debian GNU/Linux, including consulting, custom development, support, and training.
+            second_path:
+              - Project Membership / Civil Infrastructure Platform (CIP)
+              - Project Membership / The Linux Foundation
+          - item:
             name: Frontegg (member)
             homepage_url: https://agen.co/
             logo: frontegg_member.svg
@@ -35004,6 +35056,17 @@ landscape:
             twitter: https://twitter.com/generalelectric
             extra:
               linkedin_url: https://www.linkedin.com/company/ge-digital
+          - item:
+            name: Genesys (member)
+            homepage_url: https://genesys.com/
+            logo: genesys_member.svg
+            description: Genesys, headquartered in Daly City, California, is a leader in the development of computer telephony integration software, and develops products for contact centers, unified communications, enterprise back-office services, customer service and workforce optimization. In addition to their headquarters, the company also has offices in Canada, Latin America, Europe, the Middle East, Africa, Asia Pacific and Japan.
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/genesys
+            twitter: https://twitter.com/Genesys
+            extra:
+              linkedin_url: https://www.linkedin.com/company/genesys
           - item:
             name: Geniez (member)
             homepage_url: https://geniez.ai/
@@ -37080,10 +37143,18 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / FINOS (The Fintech Open Source Foundation)
               - Project Membership / FinOps Foundation
+              - Project Membership / Open Source Security Foundation (OpenSSF)
             crunchbase: https://www.crunchbase.com/organization/jpmorgan-chase-co
             twitter: https://twitter.com/jpmorgan
             extra:
               linkedin_url: https://www.linkedin.com/company/jpmorganchase
+          - item:
+            name: JSOC IT, Inc (member)
+            homepage_url: https://jsocit.com/
+            logo: jsoc_it_inc_member.svg
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / FINOS (The Fintech Open Source Foundation)
           - item:
             name: Juicedata Inc (member)
             homepage_url: https://juicefs.com/
@@ -37302,7 +37373,7 @@ landscape:
             name: Keymate.io (member)
             homepage_url: https://keymate.io/
             logo: keymate_io_member.svg
-            description: Keymate extends your Keycloak environment with powerful fine-grained access control, multi-tenant IAM, and real-time policy observability—without migration. Build secure, scalable identity systems with confidence.
+            description: 'Keymate is a self-hosted IAM platform: identity, single sign-on, fine-grained authorization, and audited policy changes you can roll back or have approved.'
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
@@ -37526,6 +37597,14 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/kpmg
           - item:
+            name: Kraken Tech (member)
+            homepage_url: https://kraken.tech/
+            logo: kraken_tech_member.svg
+            description: Kraken Technologies provides a leading customer platform for utilities, enabling businesses to optimize energy resources and enhance customer experiences in the global transition to green energy.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Green Software Foundation Fund
+          - item:
             name: krick.com GmbH + Co. KG (member)
             homepage_url: https://krick.com/
             logo: krick_com_gmbh_co_kg_member.svg
@@ -37568,6 +37647,7 @@ landscape:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
               - Project Membership / LF Networking (LFN)
+              - Project Membership / Open Source Security Foundation (OpenSSF)
               - Project Membership / Linux Foundation Europe
             crunchbase: https://www.crunchbase.com/organization/loodse-gmbh
             twitter: https://twitter.com/Kubermatic
@@ -39664,6 +39744,17 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/netflix
           - item:
+            name: NetFoundry (member)
+            homepage_url: https://netfoundry.io/
+            logo: netfoundry_member.svg
+            description: Use our platform and APIs to spin up global, secure, application-specific networks
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/netfoundry
+            twitter: https://twitter.com/NetFoundry
+            extra:
+              linkedin_url: https://www.linkedin.com/company/netfoundry
+          - item:
             name: Nethermind (member)
             homepage_url: https://nethermind.io/
             logo: nethermind_member.svg
@@ -40204,6 +40295,14 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / PyTorch Foundation
             crunchbase: https://www.crunchbase.com/organization/nscale
+          - item:
+            name: NTConsult (member)
+            homepage_url: https://ntconsultcorp.com/
+            logo: ntconsult_member.svg
+            description: NTConsult is a US-based nearshore software development company with over two decades of experience, delivering quality solutions and augmenting teams with skilled professionals for global clients.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / FINOS (The Fintech Open Source Foundation)
           - item:
             name: NTT DATA MSE  CORPORATION (member)
             homepage_url: https://nttd-mse.com/
@@ -40933,12 +41032,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/palark
           - item:
-            name: Pallas Security (member)
-            homepage_url: https://pallassecurity.com/
-            logo: pallas_security_member.svg
-            second_path:
-              - Project Membership / The Linux Foundation
-          - item:
             name: Palma.ai (member)
             homepage_url: https://palma.ai/
             logo: palma_ai_member.svg
@@ -41180,6 +41273,7 @@ landscape:
             description: PHYTEC is a company that develops and produces embedded components for global use in industrial series products. They offer embedded hardware and software, as well as design, software, and production services.
             second_path:
               - Project Membership / The Linux Foundation
+              - Project Membership / Yocto Project Fund
               - Project Membership / Linux Foundation Europe
             crunchbase: https://www.crunchbase.com/organization/phytec
           - item:
@@ -41499,6 +41593,17 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/powerleader-computer-system-co-ltd
           - item:
+            name: PQShield Ltd. (member)
+            homepage_url: https://pqshield.com/
+            logo: pqshield_ltd_member.svg
+            description: Leading Experts in Post-Quantum Cryptography From Theory to Deployment. Major contributor to @usnistgov's cryptography standards. Originated from @uniOfOxford
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / RISC-V International
+            twitter: https://twitter.com/PqShield
+            extra:
+              linkedin_url: https://www.linkedin.com/company/pqshield
+          - item:
             name: Precisely Holdings, LLC (member)
             homepage_url: https://precisely.com/
             logo: precisely_holdings_llc_member.svg
@@ -41633,6 +41738,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/profisea
           - item:
+            name: Profound (member)
+            homepage_url: https://tryprofound.com/
+            logo: profound_member.svg
+            description: 'Profound: Innovative technology solutions for businesses.'
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: ProSiebenSat.1 Tech & Services GmbH (member)
             homepage_url: https://prosiebensat1.com/
             logo: prosiebensat_1_tech_services_gmbh_member.svg
@@ -41643,7 +41755,6 @@ landscape:
 
               1 Media SE is a European mass media company, based in Germany.
             second_path:
-              - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/prosiebensat1
             twitter: https://twitter.com/P7S1Group
@@ -41836,6 +41947,13 @@ landscape:
             twitter: https://twitter.com/qlik
             extra:
               linkedin_url: https://www.linkedin.com/company/qlik
+          - item:
+            name: Qodo (member)
+            homepage_url: https://qodo.ai/
+            logo: qodo_member.svg
+            description: Qodo provides a generative AI coding platform that enables developers to efficiently write, test, and review code within their integrated development environments and version control systems, while ensuring adherence to best practices and enhancing ove...
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: QT Group (member)
             homepage_url: https://qt.io/
@@ -42107,6 +42225,17 @@ landscape:
             twitter: https://twitter.com/rambusinc
             extra:
               linkedin_url: https://www.linkedin.com/company/rambus
+          - item:
+            name: Rapid7, Inc. (member)
+            homepage_url: https://rapid7.com/
+            logo: rapid7_inc_member.svg
+            description: Rapid7, Inc. provides security data and analytics solutions that enable organizations to implement an analytics-driven approach to cyber security. It offers threat exposure management solutions, including Nexpose that enables customers to assess and remediate their exposure to cyber risk; Metasploit, a penetration testing software solution; and AppSpider, an application security testing solution. The company also provides incident detection and response solutions, such as InsightUBA, a cloud-based solution that enables customers to detect intruders; InsightIDR, a cloud based offering for incident detection and response; Analytic Response, a managed service that provides customers with threat detection; and incident response services that provide customers with access to security experts and experience. In addition, it offers machine data and search solutions, which include Logentries, a cloud-based solution for collecting, searching, visualizing, and analyzing machine data and logs, as well as enables organizations to store and search data in real time. Further, the company offers analytic and incident response services; and security advisory services, such as cyber security maturity assessment, incident response program development, security program development, security assessment, and security awareness training and threat modeling. It offers its products through a combination of perpetual and term software licenses, cloud-based subscriptions, and managed services offerings. The company serves clients in technology, energy, financial services, healthcare and life sciences, manufacturing, media and entertainment, retail, education, real estate, transportation, government, and professional services industries through direct inside and field sales teams, and indirect channel partner relationships in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. Rapid7, Inc. was incorporated in 2000 and is headquartered in Boston, Massachusetts. Rapid7 is a managed services provider (MSP).
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/rapid7
+            twitter: https://twitter.com/rapid7
+            extra:
+              linkedin_url: https://www.linkedin.com/company/rapid7
           - item:
             name: rapid cycle solutions (member)
             homepage_url: https://rapidcyclesolutions.com/
@@ -42727,6 +42856,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: SailPoint (member)
+            homepage_url: https://sailpoint.com/
+            logo: sailpoint_member.svg
+            description: SailPoint
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Salesforce.com, Inc. (member)
             homepage_url: https://salesforce.com/
             logo: salesforce_com_inc_member.svg
@@ -42937,6 +43073,13 @@ landscape:
             twitter: https://twitter.com/Scaleway
             extra:
               linkedin_url: https://www.linkedin.com/company/scaleway
+          - item:
+            name: Scarp Protocol Inc. (member)
+            homepage_url: https://scarpprotocol.com/
+            logo: scarp_protocol_inc_member.svg
+            description: Scarp Protocol develops a four-layer protocol substrate designed to provide foundational infrastructure for governable artificial intelligence, integrating identity, cooperation, governance, and settlement to ensure that AI systems can operate within a...
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Schneider Electric (member)
             homepage_url: https://se.com/
@@ -43392,12 +43535,6 @@ landscape:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/shinesoft-co-ltd
-          - item:
-            name: Shinkai (member)
-            homepage_url: https://shinkai.com/
-            logo: shinkai_member.svg
-            second_path:
-              - Project Membership / The Linux Foundation
           - item:
             name: Shipfox (member)
             homepage_url: https://shipfox.io/
@@ -44634,6 +44771,15 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / FinOps Foundation
+          - item:
+            name: Succinct (member)
+            homepage_url: https://succinct.xyz/
+            logo: succinct_member.svg
+            description: Succinct builds zero-knowledge infrastructure that proves what’s real—bringing verifiable computation and content authenticity to AI, media, and digital systems.
+            second_path:
+              - Project Membership / LF Decentralized Trust
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/succinct
           - item:
             name: Sudo Information Technology Co. Ltd. (member)
             homepage_url: https://sudoinfotech.com/
@@ -45987,15 +46133,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/trustasia
           - item:
-            name: TrustEngine B.V. (member)
-            homepage_url: https://trustengine.eu/
-            logo: trustengine_b_v_member.svg
-            description: E.id Projects is a technology company that specializes in providing innovative solutions for businesses. We offer a wide range of products and services, including software development, web design, mobile app development, and IT consulting. Our team of ...
-            second_path:
-              - Project Membership / Cloud Native Computing Foundation (CNCF)
-              - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/eidp
-          - item:
             name: Trustless Labs (member)
             homepage_url: https://trustlesslabs.ai/
             logo: trustless_labs_member.svg
@@ -46010,7 +46147,6 @@ landscape:
             description: Trustwise is a company that provides industry-tailored GenAI safety software to address LLM hallucinations and data commingling at scale. Their products empower users to innovate safely and responsibly with generative AI.
             second_path:
               - Project Membership / The Linux Foundation
-              - Project Membership / FinOps Foundation
           - item:
             name: Tsavorite Scalable Intelligence, inc (member)
             homepage_url: https://tsavoritesi.com/
@@ -46110,17 +46246,6 @@ landscape:
             twitter: https://twitter.com/Tuxera
             extra:
               linkedin_url: https://www.linkedin.com/company/tuxera
-          - item:
-            name: Twilio (member)
-            homepage_url: https://twilio.com/
-            logo: twilio_member.svg
-            description: With Twilio, unite communications and strengthen customer relationships across your business – from marketing and sales to customer service and operations.
-            second_path:
-              - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/twilio
-            twitter: https://twitter.com/twilio
-            extra:
-              linkedin_url: https://www.linkedin.com/company/twilio-inc.
           - item:
             name: Tyk Technologies Ltd. (member)
             homepage_url: https://tyk.io/
@@ -46837,6 +46962,13 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/vjsar
             extra:
               linkedin_url: https://www.linkedin.com/company/vjsar-consultant-service-ltd
+          - item:
+            name: vMind Bilgi Teknolojileri (member)
+            homepage_url: https://portvmind.com/
+            logo: vmind_bilgi_teknolojileri_member.svg
+            description: portvMind is an ICT company based in Istanbul that offers systems integration and technology services with innovative and effective solutions in the field of information. They aim to increase business efficiency through their expertise, knowledge, and ...
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Vodafone Group Plc. (member)
             homepage_url: https://vodafone.com/
@@ -48099,13 +48231,6 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / Overture Maps Foundation Fund
           - item:
-            name: ZeroClick Inc (member)
-            homepage_url: https://zeroclick.ai/
-            logo: zeroclick_inc_member.svg
-            description: ZeroClick AI provides integrated, automated cloud solutions to streamline firm workflows to zero clicks, enabling businesses to automate processes efficiently and increase productivity and profitability at scale.
-            second_path:
-              - Project Membership / The Linux Foundation
-          - item:
             name: zerohash us llc (member)
             homepage_url: https://zerohash.com/
             logo: zerohash_us_llc_member.svg
@@ -48698,6 +48823,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: .au Domain Administration Ltd. (member)
+            homepage_url: https://auda.org.au/
+            logo: au_domain_administration_ltd_member.svg
+            description: auDA is the trusted administrator of the .au domain name system, supporting over 4 million .au domain names. They promote education, research, and public feedback to enhance the utility of the Australian internet.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Australian Research Data Commons (member)
             homepage_url: https://ardc.edu.au/
             logo: australian_research_data_commons_member.svg
@@ -49077,6 +49209,13 @@ landscape:
             homepage_url: https://casper.network/
             logo: casper_member.svg
             description: Casper Network is a blockchain platform that offers upgradable smart contracts and predictable gas fees. The Casper Association, a nonprofit entity, drives the evolution and decentralization of the network, providing resources to accelerate adoption an...
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
+            name: Celo (member)
+            homepage_url: https://celo.org/
+            logo: celo_member.svg
+            description: Celo is a blockchain platform that is mobile-first, EVM compatible, and carbon negative. It aims to scale Ethereum with real-world solutions, offering low-cost, multi-currency gas fees and lightning-fast transactions. The Celo Foundation, established i...
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -51240,6 +51379,14 @@ landscape:
               - Project Membership / LF Networking (LFN)
             crunchbase: https://www.crunchbase.com/organization/institute-for-information-industry-2
           - item:
+            name: Institute of Aeronautical Engineering (member)
+            homepage_url: https://iare.ac.in/
+            logo: institute_of_aeronautical_engineering_member.svg
+            description: IARE, established in 2000, is a top engineering college in Hyderabad, specializing in Aeronautical and allied branches, known for producing disciplined professional engineers and ranked among the top 200 engineering institutions in India by NIRF 2023.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / PyTorch Foundation
+          - item:
             name: Institute of Software Chinese Academy of Sciences (member)
             homepage_url: https://iscas.ac.cn/
             logo: institute_of_software_chinese_academy_of_sciences_member.svg
@@ -51251,6 +51398,7 @@ landscape:
               - Project Membership / RISC-V International
               - Project Membership / Open Source Security Foundation (OpenSSF)
               - Project Membership / Linux Foundation Europe
+              - Project Membership / PyTorch Foundation
             crunchbase: https://www.crunchbase.com/organization/institute-of-software-chinese-academy-of-sciences
           - item:
             name: Institut Mines-Télécom (IMT) (member)
@@ -52062,6 +52210,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/mdandersoncancercenter
           - item:
+            name: MEF (member)
+            homepage_url: https://mobileecosystemforum.com/
+            logo: mef_member.svg
+            description: MEF serves as a global trade body that facilitates networking and collaboration across the mobile ecosystem, aiming to address industry challenges and promote sustainable growth while enhancing consumer trust and inclusion.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: MEF Forum (member)
             homepage_url: https://mef.net/
             logo: mef_forum_member.svg
@@ -52158,6 +52313,14 @@ landscape:
               - Project Membership / RISC-V International
             extra:
               linkedin_url: https://www.linkedin.com/company/usman-institute-of-technology
+          - item:
+            name: Miljodirektoratet/Norwegian Environment Agency (member)
+            homepage_url: https://miljodirektoratet.no/
+            logo: miljodirektoratet_norwegian_environment_agency_member.svg
+            description: Norwegian Environment Agency works to ensure a clean environment by reducing emissions, managing nature, and preventing pollution with over 700 employees in Trondheim, Oslo, and SNO.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Green Software Foundation Fund
           - item:
             name: Ministry of Transport, Communications & Information Technology (member)
             homepage_url: https://mtcit.gov.om/
@@ -53501,6 +53664,12 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/psg-college-of-technology
           - item:
+            name: Public Health Action Network Inc (member)
+            homepage_url: https://phan.global/
+            logo: public_health_action_network_inc_member.svg
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Purdue University (member)
             homepage_url: https://purdue.edu/
             logo: purdue_university_member.svg
@@ -53704,6 +53873,7 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / OpenPOWER Foundation
+              - Project Membership / RISC-V International
             crunchbase: https://www.crunchbase.com/organization/rice-university-2
             twitter: https://twitter.com/RiceUniversity
             extra:
@@ -53751,6 +53921,7 @@ landscape:
             logo: ritsumeikan_university_member.svg
             description: '立命館大学: Private university in Japan offering diverse academic programs and hosting the International Joint Digital Archiving Center for Japanese Art & Culture.'
             second_path:
+              - Project Membership / Civil Infrastructure Platform (CIP)
               - Project Membership / The Linux Foundation
               - Project Membership / ELISA Fund
           - item:
@@ -56511,6 +56682,13 @@ landscape:
             twitter: https://twitter.com/ZJU_China
             extra:
               linkedin_url: https://www.linkedin.com/company/zhejiang-university
+          - item:
+            name: Πανεπιστήμιο Θεσσαλίας (University of Thessaly) (member)
+            homepage_url: https://uth.gr/
+            logo: panepistemio_thessalias_university_of_thessaly_member.svg
+            description: University of Thessaly offers specialized programs across 14 departments, focusing on academic excellence and innovation in Greece.
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: 臺灣區塊鏈愛好者協會 (Taiwan Association for Blockchain Ecosystem Innovation, TABEI) (member)
             homepage_url: https://chain.tw/
