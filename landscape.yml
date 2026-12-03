@@ -2402,6 +2402,33 @@ landscape:
                 project_org: https://github.com/cadence-workflow
             additional_repos: []
           - item:
+            name: CAIPE
+            homepage_url: https://caipe.io/
+            logo: caipe.svg
+            description: develop a multi-agent system and reference implementation for automating platform engineering and cloud native operations using secure, persona-driven AI agents integrated with standard tools and protocols
+            second_path:
+              - Project Group / Cloud Native Computing Foundation (CNCF)
+              - Technology Sector / DevOps, CI:CD & Site Reliability
+              - Technology Sector / Cloud, Containers & Virtualization
+            repo_url: https://github.com/caipe-io/ai-platform-engineering
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-11-09'
+              dev_stats_url: https://insights.linuxfoundation.org/project/caipe
+              lfx_slug: caipe
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/caipe
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXjmba2iru1Apdi9
+              annotations:
+                project_org: https://github.com/caipe-io
+            additional_repos:
+              - repo_url: https://github.com/caipe-io/caipe-cli
+              - repo_url: https://github.com/caipe-io/governance
+              - repo_url: https://github.com/caipe-io/agentic-apps
+          - item:
             name: Caliper
             homepage_url: https://www.hyperledger.org/projects/caliper
             logo: caliper.svg
@@ -6974,26 +7001,6 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfHPd7uuIUDb2ozEev
           - item:
-            name: Ergo
-            homepage_url: https://www.accordproject.org/
-            logo: ergo.svg
-            description: Ergo provides a simple expression language to describe computation. From those expressions, one can write functions, clauses, and then whole contract logic.
-            second_path:
-              - Industry / Cross-Industry
-              - Technology Sector / Blockchain
-              - Technology Sector / Web & Application Development
-            crunchbase: https://www.crunchbase.com/organization/linux-foundation
-            extra:
-              accepted: '2019-05-14'
-              lfx_slug: accord-ergo
-              other_links:
-                - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/accord-ergo
-                - name: iCal
-                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001JWs5FQAT
-                - name: Charter
-                  url: https://github.com/accordproject/ergo/blob/master/CHARTER.md
-          - item:
             name: ESLint
             homepage_url: https://eslint.org/
             logo: eslint.svg
@@ -8516,8 +8523,8 @@ landscape:
               - repo_url: https://github.com/gnuradio/gnuradio4
               - repo_url: https://github.com/gnuradio/volk
               - repo_url: https://github.com/gnuradio/gr-governance
-              - repo_url: https://github.com/gnuradio/gnuradio4-library
               - repo_url: https://github.com/gnuradio/gnuradio4-blocks
+              - repo_url: https://github.com/gnuradio/gnuradio4-studio
           - item:
             name: Golang Toolset for VPP (GoVPP)
             homepage_url: https://wiki.fd.io/view/GoVPP
@@ -13760,6 +13767,27 @@ landscape:
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/materialx/materialx_Charter.pdf?v=1763650361119
           - item:
+            name: MatrixHub
+            homepage_url: https://matrixhub.ai/
+            logo: matrixhub.svg
+            description: develop a self-hosted model registry that distributes, governs, and replicates large AI model artifacts across Kubernetes-based inference clusters
+            second_path:
+              - Project Group / Cloud Native Computing Foundation (CNCF)
+              - Technology Sector / AI, ML, Data & Analytics
+              - Technology Sector / Cloud, Containers & Virtualization
+            repo_url: https://github.com/matrixhub-ai/matrixhub
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-10-27'
+              dev_stats_url: https://insights.linuxfoundation.org/project/matrixhub
+              lfx_slug: matrixhub
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/matrixhub
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf8nvdfteHxVWB1ip8
+          - item:
             name: MAVLink
             homepage_url: https://mavlink.io/
             logo: mavlink.svg
@@ -17445,6 +17473,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2022-09-07'
+              dev_stats_url: https://insights.linuxfoundation.org/project/open-review-initiative
               lfx_slug: open-review-initiative
               other_links:
                 - name: Calendar
@@ -32820,13 +32849,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/denso
           - item:
-            name: Denver Technologies (Warp) (member)
-            homepage_url: https://warp.dev/
-            logo: denver_technologies_warp_member.svg
-            description: Warp is a modern Rust-based terminal with AI, revolutionizing the command line experience for faster software development and enhanced collaboration.
-            second_path:
-              - Project Membership / The Linux Foundation
-          - item:
             name: Denvr Dataworks (member)
             homepage_url: https://denvrdata.com/
             logo: denvr_dataworks_member.svg
@@ -35660,14 +35682,6 @@ landscape:
             twitter: https://twitter.com/HasuraHQ
             extra:
               linkedin_url: https://www.linkedin.com/company/hasura
-          - item:
-            name: Hatchet (member)
-            homepage_url: https://hatchet.run/
-            logo: hatchet_member.svg
-            second_path:
-              - Project Membership / Cloud Native Computing Foundation (CNCF)
-              - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/hatchet-0f2d
           - item:
             name: Hawcx (member)
             homepage_url: https://hawcx.com/
@@ -39738,7 +39752,6 @@ landscape:
               - Project Membership / OpenJS Foundation
               - Project Membership / The Linux Foundation
               - Project Membership / Academy Software Foundation (ASWF)
-              - Project Membership / eBPF Foundation
             crunchbase: https://www.crunchbase.com/organization/netflix
             twitter: https://twitter.com/netflix
             extra:
@@ -47278,6 +47291,13 @@ landscape:
             twitter: https://twitter.com/wargaming_net
             extra:
               linkedin_url: https://www.linkedin.com/company/wargaming-net
+          - item:
+            name: Warp (member)
+            homepage_url: https://warp.dev/
+            logo: warp_member.svg
+            description: Warp is a modern Rust-based terminal with AI, revolutionizing the command line experience for faster software development and enhanced collaboration.
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Wavecon GmbH (member)
             homepage_url: https://wavecon.de/
