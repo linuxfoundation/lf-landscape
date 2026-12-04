@@ -26,4 +26,5 @@ projectsAddPMOManagedStatus: true
 projectsAddParentProject: true
 projectsFilterByParentSlug: false
 projectsAddCategory: false
+projectsAddLegalParent: true
 addOtherProjectMemberships: true
