@@ -25696,6 +25696,29 @@ landscape:
               - repo_url: https://github.com/vllm-project/speculators
               - repo_url: https://github.com/vllm-project/semantic-router
           - item:
+            name: vm-api
+            homepage_url: https://vm-api.io/
+            logo: vm_api.svg
+            description: develop a vendor-neutral Kubernetes API for declaring and operating the full lifecycle of virtual machines across any hypervisor through pluggable providers
+            second_path:
+              - Project Group / Cloud Native Computing Foundation (CNCF)
+              - Technology Sector / Cloud, Containers & Virtualization
+            repo_url: https://github.com/vm-api/vm-api
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-10-15'
+              dev_stats_url: https://insights.linuxfoundation.org/project/vm-api
+              lfx_slug: vm-api
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/vm-api
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfljG8kpzhGSf5GnKh
+              annotations:
+                project_org: https://github.com/vm-api
+            additional_repos: []
+          - item:
             name: VNF Requirements
             homepage_url: https://wiki.onap.org/x/eZlk
             logo: vnf_requirements.svg
@@ -46594,6 +46617,17 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/tuxera
           - item:
+            name: Twilio (member)
+            homepage_url: https://twilio.com/
+            logo: twilio_member.svg
+            description: With Twilio, unite communications and strengthen customer relationships across your business – from marketing and sales to customer service and operations.
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/twilio
+            twitter: https://twitter.com/twilio
+            extra:
+              linkedin_url: https://www.linkedin.com/company/twilio-inc.
+          - item:
             name: Tyk Technologies Ltd. (member)
             homepage_url: https://tyk.io/
             logo: tyk_technologies_ltd_member.svg
@@ -54278,9 +54312,9 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/risc-v-international-association
           - item:
             name: Ritsumeikan University (member)
-            homepage_url: https://ritsumei.ac.jp/
+            homepage_url: https://en.ritsumei.ac.jp/
             logo: ritsumeikan_university_member.svg
-            description: '立命館大学: Private university in Japan offering diverse academic programs and hosting the International Joint Digital Archiving Center for Japanese Art & Culture.'
+            description: Founded in 1900 in Kyoto, Ritsumeikan University is one of Japan’s leading comprehensive private universities, with campuses in Kyoto, Osaka, and Shiga. The university promotes excellence in education and research, cultivates talent capable of thriving on the global stage, and is committed to creating new knowledge and technologies to address societal challenges.
             second_path:
               - Project Membership / Civil Infrastructure Platform (CIP)
               - Project Membership / The Linux Foundation
@@ -55519,16 +55553,6 @@ landscape:
             twitter: https://twitter.com/regtech_1
             extra:
               linkedin_url: https://www.linkedin.com/company/the-regtech-association
-          - item:
-            name: The Ritsumeikan Trust (member)
-            homepage_url: https://en.ritsumei.ac.jp/
-            logo: the_ritsumeikan_trust_member.svg
-            description: Ritsumeikan University is a private university in Kyoto, Japan, that traces its origin to 1869.
-            second_path:
-              - Project Membership / The Linux Foundation
-              - Project Membership / LF Edge
-            crunchbase: https://www.crunchbase.com/organization/ritsumeikan-university
-            twitter: https://twitter.com/RitsARC
           - item:
             name: The Society Library (member)
             homepage_url: https://societylibrary.org/
