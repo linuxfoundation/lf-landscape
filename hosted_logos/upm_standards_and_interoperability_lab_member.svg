@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8203a"/>
+      <stop offset="100%" stop-color="#c8323f"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5941f"/>
+      <stop offset="100%" stop-color="#f7b733"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f8f3a"/>
+      <stop offset="100%" stop-color="#5aa64a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Small flame tip at top -->
+  <path fill="url(#orangeGrad)" d="
+    M 246 118
+    C 238 138, 233 152, 238 166
+    C 241 175, 249 178, 256 172
+    C 262 166, 260 155, 253 144
+    C 249 136, 247 127, 246 118
+    Z" />
+
+  <!-- Green leaf/swoosh curling from the flame down to the right -->
+  <path fill="url(#greenGrad)" d="
+    M 250 150
+    C 268 158, 288 168, 298 186
+    C 308 204, 306 224, 292 236
+    C 278 248, 258 246, 244 234
+    C 230 222, 224 204, 228 186
+    C 231 172, 240 160, 250 150
+    Z" />
+
+  <!-- Main red S-shaped body -->
+  <path fill="url(#redGrad)" d="
+    M 232 222
+    C 216 232, 200 246, 196 266
+    C 192 286, 202 306, 222 318
+    C 246 332, 276 336, 296 352
+    C 316 368, 322 392, 310 412
+    C 300 428, 282 436, 264 434
+    C 278 424, 288 408, 284 392
+    C 280 376, 264 366, 246 358
+    C 220 346, 192 338, 176 316
+    C 160 294, 162 262, 182 242
+    C 196 228, 214 220, 232 222
+    Z" />
+
+  <!-- Bottom-left orange swoosh -->
+  <path fill="url(#orangeGrad)" d="
+    M 176 296
+    C 168 312, 166 330, 176 346
+    C 188 364, 210 374, 228 388
+    C 244 400, 254 414, 250 430
+    C 248 400, 226 388, 206 374
+    C 188 362, 172 348, 168 328
+    C 165 316, 168 304, 176 296
+    Z" />
+</svg>
