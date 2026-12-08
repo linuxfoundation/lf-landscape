@@ -13248,6 +13248,25 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lftpj5ByEcxuhYBIar
           - item:
+            name: lightsim2grid
+            homepage_url: https://lightsim2grid.readthedocs.io/en/latest/
+            logo: lightsim2grid.svg
+            description: LightSim2Grid is a simulator that can be used to accelerate the computation (leading to approximately the same results) when using the Grid2Op platform.
+            second_path:
+              - Technology Sector / Safety-Critical Systems
+            repo_url: https://github.com/Grid2op/lightsim2grid
+            license: MPL-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-11-30'
+              dev_stats_url: https://insights.linuxfoundation.org/project/lightsim2grid
+              lfx_slug: lightsim2grid
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/lightsim2grid
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfTQb7VjEqDgpHGlaL
+          - item:
             name: Lima
             homepage_url: https://github.com/lima-vm/lima
             logo: lima.svg
@@ -20680,6 +20699,25 @@ landscape:
                 project_org: https://github.com/reactive-streams
             additional_repos: []
           - item:
+            name: React Native Web
+            homepage_url: https://github.com/necolas/react-native-web
+            logo: react_native_web.svg
+            description: React Native for Web is a compatibility layer that lets you run React Native components and APIs inside a standard web browser.
+            second_path:
+              - Technology Sector / Cross-Technology
+            repo_url: https://github.com/necolas/react-native-web
+            license: MIT
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-11-06'
+              dev_stats_url: https://insights.linuxfoundation.org/project/react-native-web
+              lfx_slug: react-native-web
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/react-native-web
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfvtWnFb48mAjtrFc2
+          - item:
             name: Real Time Data Ingestion Platform (RTDIP)
             homepage_url: https://lfenergy.org/projects/real-time-data-ingestion-platform-rtdip/
             logo: real_time_data_ingestion_platform_rtdip.svg
@@ -22856,6 +22894,24 @@ landscape:
               - repo_url: https://github.com/thesofproject/sof-docs
               - repo_url: https://github.com/thesofproject/sof-bin
               - repo_url: https://github.com/thesofproject/sof-test
+          - item:
+            name: Space Grade Linux Fund
+            homepage_url: https://spacelinux.org/
+            logo: space_grade_linux_fund.svg
+            description: The purpose of the Space Grade Linux Fund (the “Directed Fund”) is to raise, budget and spend funds in support of the Space Grade Linux a Series of LF Projects, LLC (the “Technical Project”), in accordance with the provisions of this Charter.
+            second_path:
+              - Project Group / The Linux Foundation
+              - Technology Sector / Cross-Technology
+            license: TBD / NA
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-12-09'
+              lfx_slug: space-grade-linux-fund
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/space-grade-linux-fund
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfYSYGUbYDsvdKhjyc
           - item:
             name: Spack
             homepage_url: https://spack.io/
@@ -30286,6 +30342,7 @@ landscape:
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/bnsf-railway-company
           - item:
             name: BNY (member)
             homepage_url: https://bnymellon.com/
@@ -30965,6 +31022,17 @@ landscape:
             description: 'Enabling Zero Trust And Beyond for the AI Enterprise. #ZeroAndBeyond'
             second_path:
               - Project Membership / The Linux Foundation
+          - item:
+            name: Cato Networks (member)
+            homepage_url: https://catonetworks.com/
+            logo: cato_networks_member.svg
+            description: Cato Networks, Ltd. is an enterprise networking and security company.  They offer a Cato Cloud which  connects all business resources including data centers, branches, mobile users and cloud infrastructure into a unified global network. Based in Tel Aviv, Israel, Cato Networks was founded in 2015.
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/cato-networks
+            twitter: https://twitter.com/CatoNetworks
+            extra:
+              linkedin_url: https://www.linkedin.com/company/cato-networks
           - item:
             name: Causely (member)
             homepage_url: https://causely.ai/
@@ -38421,6 +38489,14 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/lineo-solutions-inc-
           - item:
+            name: linro (member)
+            homepage_url: https://linro.io/
+            logo: linro_member.svg
+            second_path:
+              - Project Membership / Cloud Native Computing Foundation (CNCF)
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/linro
+          - item:
             name: Linutronix GmbH (member)
             homepage_url: https://linutronix.de/
             logo: linutronix_gmbh_member.svg
@@ -40004,13 +40080,6 @@ landscape:
             twitter: https://twitter.com/naver
             extra:
               linkedin_url: https://www.linkedin.com/company/naver
-          - item:
-            name: Nawi (member)
-            homepage_url: https://nawi.ke/
-            logo: nawi_member.svg
-            description: Nawi develops digital solutions that empower governments and partners to leverage data and technology for enhancing public health and broader public sector systems, emphasizing accountability and purpose-driven initiatives.
-            second_path:
-              - Project Membership / The Linux Foundation
           - item:
             name: NEAR (member)
             homepage_url: https://near.ai/
@@ -44699,7 +44768,10 @@ landscape:
             name: Space Cubics (member)
             homepage_url: https://spacecubics.com/
             logo: space_cubics_member.svg
-            description: Space Cubics is a JAXA venture focused on developing affordable and high-performance space computers for sale, as well as providing contract development of space equipment. Leveraging technology from the International Space Station, their products ensu...
+            description: |-
+              Space Cubics is the first co-founded JAXA venture company. Developers of consumer computers who have had many of the achievements adopted on the Japanese Experiment Module "Kibo" on the International Space Station and JAXA staff teamed up to establish this company.
+
+              Leveraging the wide range of know-how cultivated from the many launches and operation carried out thus far, the company plans to create an industry that is conducive for simple entry into space exploration by making it cheaper and easier to carry out space exploration, which has been a field that was difficult to enter in the past. The company aims to expand the space exploration industry to realize an era where anyone will be able to go play on the moon.
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Zephyr Project
@@ -47424,6 +47496,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: Voyager (member)
+            homepage_url: https://voyagertechnologies.com/
+            logo: voyager_member.svg
+            description: Voyager specializes in providing innovative defense and space technology solutions, focusing on advanced systems and infrastructure that support mission-critical operations from ground to space.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: voygr (member)
             homepage_url: https://voygr.tech/
             logo: voygr_member.svg
@@ -48919,6 +48998,13 @@ landscape:
             description: Advanced AI Society is a neutral organization of leading AI innovators that develops and promotes solutions focused on enhancing privacy, verification, and transparency within the AI ecosystem, specifically through decentralized GPU markets, consent on...
             second_path:
               - Project Membership / LF Decentralized Trust
+              - Project Membership / The Linux Foundation
+          - item:
+            name: Africa Digital Health Academy (member)
+            homepage_url: https://adha.edu.et/
+            logo: africa_digital_health_academy_member.svg
+            description: Africa Digital Health Academy provides African contextualized training in digital health and artificial intelligence, offering a personalized certification pathway for healthcare professionals, students, and digital health learners to advance from Asso...
+            second_path:
               - Project Membership / The Linux Foundation
           - item:
             name: Africa Quantum Consortium (member)
