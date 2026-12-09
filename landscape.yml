@@ -320,6 +320,9 @@ landscape:
       - subcategory:
         name: x402 Foundation
         items: []
+      - subcategory:
+        name: Space Grade Linux Fund
+        items: []
   - category:
     name: PMO Managed
     subcategories:
@@ -17034,6 +17037,7 @@ landscape:
             description: The Open Health Stack Software Foundation provides a neutral, community-owned home for the open-source building blocks of global digital health. We maintain standards-based libraries and tools that make it easy to build on HL7 FHIR and we host a model-agnostic AI Commons for the safe and verifiable use of AI in health. We turn these foundations into care and expanding access across the global south with the help of developers and the local communities.
             second_path:
               - Project Group / The Linux Foundation
+              - PMO Managed / All
               - Technology Sector / Web & Application Development
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
@@ -20003,7 +20007,7 @@ landscape:
               annotations:
                 project_org: https://github.com/powsybl
             additional_repos:
-              - repo_url: https://github.com/powsybl/powsybl-open-loadflow
+              - repo_url: https://github.com/powsybl/powsybl-network-analysis
               - repo_url: https://github.com/powsybl/powsybl-diagram
               - repo_url: https://github.com/powsybl/pypowsybl
               - repo_url: https://github.com/powsybl/powsybl-open-rao
@@ -22894,6 +22898,32 @@ landscape:
               - repo_url: https://github.com/thesofproject/sof-docs
               - repo_url: https://github.com/thesofproject/sof-bin
               - repo_url: https://github.com/thesofproject/sof-test
+          - item:
+            name: Space Grade Linux
+            homepage_url: https://github.com/Space-Grade-Linux
+            logo: space_grade_linux.svg
+            description: The SGL SIG aims to provide a Yocto layer for building a Linux distribution for space missions.
+            second_path:
+              - Project Group / Space Grade Linux Fund
+              - PMO Managed / All
+              - Technology Sector / IoT & Embedded
+            repo_url: https://github.com/space-grade-linux/meta-sgl
+            license: MIT
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-04-16'
+              dev_stats_url: https://insights.linuxfoundation.org/project/space-grade-linux
+              lfx_slug: space-grade-linux
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/space-grade-linux
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfCmtIqSKjlSRkFhvo
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/space-grade-linux/space-grade-linux_Charter.pdf?v=1776704025694
+              annotations:
+                project_org: https://github.com/space-grade-linux
+            additional_repos: []
           - item:
             name: Space Grade Linux Fund
             homepage_url: https://spacelinux.org/
@@ -27028,6 +27058,7 @@ landscape:
               - Project Membership / Automotive Grade Linux (AGL)
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+              - Project Membership / Dronecode Project, Inc.
               - Project Membership / TODO Group
               - Project Membership / Yocto Project Fund
               - Project Membership / Zephyr Project
@@ -37994,7 +38025,7 @@ landscape:
             name: Kong Inc. (member)
             homepage_url: https://konghq.com/
             logo: kong_inc_member.svg
-            description: Kong Inc. is the microservices API company. We are best known as the creator and primary supporter of the Kong platform, the most widely adopted open-source Microservice API gateway.
+            description: Kong Inc., the AI Connectivity Company, is building the connectivity layer of AI. Trusted by the Fortune 500® and AI-native startups alike, Kong’s unified API and AI platform enables organizations to secure, manage, accelerate, govern, and monetize the flow of intelligence across APIs and AI traffic — on any model, any cloud.
             second_path:
               - Project Membership / OpenAPI Initiative
               - Project Membership / Cloud Native Computing Foundation (CNCF)
@@ -46383,9 +46414,9 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
-            name: T- Mobile dba Sprint Corporation (member)
+            name: T-Mobile USA, Inc. (member)
             homepage_url: https://sprint.com/
-            logo: t_mobile_dba_sprint_corporation_member.svg
+            logo: t_mobile_usa_inc_member.svg
             description: Sprint is a communications services company that creates more and better ways to connect its customers to the things they care about most. Sprint served more than 59.4 million connections as of June 30, 2016 and is widely recognized for developing, engineering and deploying innovative technologies, including the first wireless 4G service from a national carrier in the United States; leading no-contract brands including Virgin Mobile USA, Boost Mobile, and Assurance Wireless; instant national and international push-to-talk capabilities; and a global Tier 1 Internet backbone. Sprint is headquartered in Overland Park, Kansas.
             second_path:
               - Project Membership / The Linux Foundation
@@ -46616,6 +46647,7 @@ landscape:
             description: TrustAsia is a professional network information security service provider, specializing in providing a series of network information security management solutions, such as SSL digital certificate of international famous brand, SSL certificate of TrustA...
             second_path:
               - Project Membership / The Linux Foundation
+              - Project Membership / Trust Over IP Project (ToIP)
               - Project Membership / Coalition for Content Provenance and Authenticity Fund (C2PA)
             extra:
               linkedin_url: https://www.linkedin.com/company/trustasia
@@ -48585,7 +48617,7 @@ landscape:
             name: Ybor.AI (member)
             homepage_url: https://ybor.ai/
             logo: ybor_ai_member.svg
-            description: Build faster with Ybor. Enterprise development platform that accelerates your team.
+            description: 'Your people build. Ybor runs the rest: the internal developer platform, as a service. SOC 2® Type 2 report. Runs in your cloud. No lock-in.'
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
@@ -50965,6 +50997,18 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/european-blockchain-association-e-v
           - item:
+            name: European Space Agency (member)
+            homepage_url: https://esa.int/
+            logo: european_space_agency_member.svg
+            description: The European Space Agency portal features the latest news in space exploration, human spaceflight, launchers, telecommunications, navigation, monitoring and space science.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / RISC-V International
+            crunchbase: https://www.crunchbase.com/organization/european-space-agency
+            twitter: https://twitter.com/esa
+            extra:
+              linkedin_url: https://www.linkedin.com/company/european-space-agency
+          - item:
             name: EUROPEUM (member)
             homepage_url: https://europeum.eu/
             logo: europeum_member.svg
@@ -51124,6 +51168,7 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / OpenPOWER Foundation
+              - Project Membership / RISC-V International
             crunchbase: https://www.crunchbase.com/organization/forschungszentrum-julich
             twitter: https://twitter.com/fz_juelich
             extra:
@@ -51384,6 +51429,7 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / LF Networking (LFN)
               - Project Membership / LF Edge
+              - Project Membership / Linux Foundation Europe
             crunchbase: https://www.crunchbase.com/organization/gradiant
             twitter: https://twitter.com/Gradiant
             extra:
