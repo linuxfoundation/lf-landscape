@@ -425,6 +425,25 @@ landscape:
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/five-spot-machine-scheduler/five-spot-machine-scheduler_Charter.pdf?v=1776103383696
           - item:
+            name: 8Knot
+            homepage_url: https://eightknot.osci.io/
+            logo: 8knot.svg
+            description: The goal of 8knot is to serve Open Source community managers, stakeholders, contributors, and enthusiasts by providing an insightful and convenient interface to the Open Source project data set collected by the project Augur.
+            second_path:
+              - Technology Sector / Cross-Technology
+            repo_url: https://github.com/chaoss/8Knot
+            license: MIT
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-10-28'
+              dev_stats_url: https://insights.linuxfoundation.org/project/a8knot
+              lfx_slug: a8knot
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/a8knot
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfg5z9z6SLOAl44FL5
+          - item:
             name: AAA
             homepage_url: https://wiki.opendaylight.org/display/ODL/AAA
             logo: aaa.svg
@@ -7416,7 +7435,7 @@ landscape:
               - repo_url: https://github.com/etcd-io/etcdlabs
           - item:
             name: EUDIPLO
-            homepage_url: https://github.com/EUDIPLO
+            homepage_url: https://eudiplo.dev/
             logo: eudiplo.svg
             description: |-
               Organizations joining the EUDI Wallet ecosystem face a tough choice: patch together protocol libraries that may not exist for their stack, or rely on proprietary solutions that risk vendor lock-in.
@@ -9135,11 +9154,11 @@ landscape:
               annotations:
                 project_org: https://github.com/cloudoperators
             additional_repos:
+              - repo_url: https://github.com/cloudoperators/greenhouse-helm
+              - repo_url: https://github.com/cloudoperators/greenhouse-mcp
               - repo_url: https://github.com/cloudoperators/greenhouse-extensions
-              - repo_url: https://github.com/cloudoperators/juno
-              - repo_url: https://github.com/cloudoperators/heureka
+              - repo_url: https://github.com/cloudoperators/rootstock
               - repo_url: https://github.com/cloudoperators/shoot-grafter
-              - repo_url: https://github.com/cloudoperators/repo-guard
           - item:
             name: Green Software Foundation Fund
             homepage_url: https://greensoftware.foundation/
@@ -11272,6 +11291,30 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfmdqWyf3pg7l3icyq
               annotations:
                 project_org: https://github.com/k0sproject
+            additional_repos: []
+          - item:
+            name: K2s
+            homepage_url: https://k2s-project.github.io/k2s/latest/
+            logo: k2s.svg
+            description: develop a lightweight, CLI-driven Kubernetes distribution that operates mixed Windows and Linux workloads across on-premises, edge, and air-gapped environments
+            second_path:
+              - Project Group / Cloud Native Computing Foundation (CNCF)
+              - Technology Sector / Cloud, Containers & Virtualization
+              - Technology Sector / IoT & Embedded
+            repo_url: https://github.com/k2s-project/k2s
+            license: MIT
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-10-01'
+              dev_stats_url: https://insights.linuxfoundation.org/project/k2s
+              lfx_slug: k2s
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/k2s
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfAzL4nJveLaAAucVZ
+              annotations:
+                project_org: https://github.com/k2s-project
             additional_repos: []
           - item:
             name: k3s
@@ -16160,7 +16203,7 @@ landscape:
               - Project Group / Cloud Native Computing Foundation (CNCF)
               - Technology Sector / Cloud, Containers & Virtualization
               - Technology Sector / DevOps, CI:CD & Site Reliability
-            repo_url: https://github.com/openchoreo/openchoreo
+            repo_url: https://github.com/openriti-platform/website
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
@@ -16173,7 +16216,7 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf3t29JQZSdthJtbKO
               annotations:
-                project_org: https://github.com/openchoreo
+                project_org: https://github.com/openriti-platform
             additional_repos: []
           - item:
             name: Open Cluster Management
@@ -24110,7 +24153,7 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001KWfavQAD
           - item:
             name: Tegaris
-            homepage_url: https://github.com/LFDT-tegaris
+            homepage_url: https://tegaris.io/
             logo: tegaris.svg
             description: The mission of the project is to develop an application-layer privacy and policy control plane for shared EVM networks.
             second_path:
@@ -35555,6 +35598,14 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: GeoTechnologies (member)
+            homepage_url: https://geot.jp/
+            logo: geotechnologies_member.svg
+            description: GeoTechnologies leverages big data and technological expertise to address environmental and social challenges through collaborative solutions with industry, government, and academia, all while aiming to fill the Earth with joy.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Overture Maps Foundation Fund
+          - item:
             name: Ghana Link Network Service (member)
             homepage_url: https://glns.info/
             logo: ghana_link_network_service_member.svg
@@ -37829,6 +37880,15 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / FinOps Foundation
+          - item:
+            name: Kestra (member)
+            homepage_url: https://kestra.io/
+            logo: kestra_member.svg
+            description: 'Kestra: Infinitely scalable data orchestration platform for modern data teams, offering open-source integration and streamlined pipeline management.'
+            second_path:
+              - Project Membership / Cloud Native Computing Foundation (CNCF)
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/kestra
           - item:
             name: Keycard (member)
             homepage_url: https://keycard.ai/
@@ -41339,6 +41399,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: Ora (member)
+            homepage_url: https://ora.ai/
+            logo: ora_member.svg
+            description: Ora.ai is a platform that allows users to create personalized chatbots with just a description and a click. With Ora.ai, users can easily generate and share their own customized Oras without the need for any coding skills.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: ORAN Development Company LLC (member)
             homepage_url: https://orandevco.com/
             logo: oran_development_company_llc_member.svg
@@ -43922,6 +43989,13 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/serviceware
           - item:
+            name: SES Engineering (Luxembourg) Sa.rl (member)
+            homepage_url: https://ses.com/
+            logo: ses_engineering_luxembourg_sa_rl_member.svg
+            description: SES is a world-leading satellite operator providing reliable and secure communications solutions globally. They connect and enable broadcast, telecom, corporate, and government customers, enriching the lives of billions worldwide. SES offers satellite ...
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: SevenLayerLabs (member)
             homepage_url: https://sevenlayer.io/
             logo: sevenlayerlabs_member.svg
@@ -46270,14 +46344,14 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/td
           - item:
             name: The Walt Disney Studios (member)
-            homepage_url: https://disney.com/
+            homepage_url: https://waltdisneystudios.com/
             logo: the_walt_disney_studios_member.svg
             description: (Disney) - Disney Parks Talent Casting is the Entertainment Casting group within Walt Disney Parks & Resorts. Many are surprised to learn that Disney is one of the largest live entertainment companies in the world. We produce thousands of special events around the world and entertain millions of Guests every year in our Theme Parks & Resorts. With such a huge scope of entertainment, there are countless ways to share your talent with our Disney Guests. From professional musical theater actors looking for their next adventure, to aspiring performers looking for a place to hone their talent and learn the business. We have a spot for just about everyone.
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Academy Software Foundation (ASWF)
               - Project Membership / Alliance for OpenUSD Fund (AOUSDF)
-            crunchbase: https://www.crunchbase.com/organization/walt-disney-internet-group
+            crunchbase: https://www.crunchbase.com/organization/walt-disney-studios
             twitter: https://twitter.com/Disney
             extra:
               linkedin_url: https://www.linkedin.com/company/disney-consumer-products-india
@@ -51104,6 +51178,14 @@ landscape:
             twitter: https://twitter.com/FeynmanPUF
             extra:
               linkedin_url: https://www.linkedin.com/company/feynman-foundation
+          - item:
+            name: Fika (member)
+            homepage_url: https://fika.org/
+            logo: fika_member.svg
+            description: Fika.Org is a technology company that specializes in developing innovative software solutions for businesses. Our team of experienced engineers and designers work closely with clients to create custom software applications that streamline operations, i...
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Overture Maps Foundation Fund
           - item:
             name: FIO Protocol (member)
             homepage_url: https://fio.net/
