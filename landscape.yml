@@ -617,6 +617,7 @@ landscape:
             description: Adaptive Cloud Agent - Python (ACA-Py) (Aries Cloud Agent Python) is an open-source framework designed to facilitate the creation, management, and utilization of decentralized digital identities. Adaptive Cloud Agent - Python (ACA-Py) enables secure, interoperable communication between entities using decentralized identifiers (DIDs) and verifiable credentials, adhering to standards such as DIDComm, OpenID4VCs and the W3C Verifiable Credentials.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation/acapy
             license: Apache-2.0
@@ -1143,6 +1144,7 @@ landscape:
             description: Open source AI decision support stack that recommends remedial actions for grid congestion, explains them, and leaves the decision to the control room operator.
             second_path:
               - Project Group / LF Energy (LFE)
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / AI, ML, Data & Analytics
               - Technology Sector / Safety-Critical Systems
             repo_url: https://github.com/ainetus/ExpertOp4Grid
@@ -1606,6 +1608,7 @@ landscape:
             description: Apostille is a comprehensive open-source platform for issuing, managing, and verifying digital credentials built on open standards.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation-labs/apostille
             license: Apache-2.0
@@ -1922,6 +1925,7 @@ landscape:
             description: Open source reliability library that helps grid and other infrastructure operators choose maintenance policies that minimize lifecycle cost and justify renewal investments.
             second_path:
               - Project Group / LF Energy (LFE)
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / AI, ML, Data & Analytics
             repo_url: https://github.com/assetlife-project/assetlife
             license: Apache-2.0
@@ -2745,6 +2749,7 @@ landscape:
             description: develop a multi-agent system and reference implementation for automating platform engineering and cloud native operations using secure, persona-driven AI agents integrated with standard tools and protocols
             second_path:
               - Project Group / Cloud Native Computing Foundation (CNCF)
+              - PMO Managed / All
               - Technology Sector / DevOps, CI:CD & Site Reliability
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/caipe-io/ai-platform-engineering
@@ -2889,6 +2894,7 @@ landscape:
             description: The mission of the Carbyne Stack project is to enable secure collaborative computing on encrypted data by leveraging Secure Multiparty Computation (MPC). Its primary goal is to facilitate safe and private data processing without the need for a trusted third party, ensuring end-to-end encryption during data transit, storage, and usage. The platform federates cloud instances into virtual clouds, offering distributed and decentralized services for storing and processing secret-shared data.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/carbynestack/carbynestack
             license: Apache-2.0
@@ -3292,6 +3298,7 @@ landscape:
             description: Chantico is a Kubernetes operator focused on bringing energy intelligence to modern, cloud-native data centers. Built as part of the Modular Integrated Sustainable Datacenters (MISD) project, Chantico provides a fully declarative way to discover, configure, and monitor physical energy measurement devices.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/chantico-project/chantico
             license: Apache-2.0
@@ -4103,6 +4110,7 @@ landscape:
             description: ClusterShell is an event-driven open source Python library, designed to run local or distant commands in parallel on server farms or on large Linux clusters.
             second_path:
               - Project Group / High Performance Software Foundation (HPSF)
+              - LF Europe Hosted Projects / High Performance Software Foundation (HPSF)
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/cea-hpc/clustershell
             license: Other
@@ -4219,6 +4227,7 @@ landscape:
             description: CobaltCore is an opinionated OpenStack distribution that builds upon IronCore's foundation to support non-cloud-native workloads, offering enhanced features like a micro-frontend self-service portal, advanced scheduling, and offering enhanced features and seamless integration with other components.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/cobaltcore-dev/cortex
             license: Apache-2.0
@@ -5275,6 +5284,7 @@ landscape:
             description: The mission of the Project is to make verifiable credential technology accessible to any developer by creating a robust ecosystem of interoperable JavaScript/TypeScript libraries.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Blockchain
             repo_url: https://github.com/openwallet-foundation/credo-ts
             license: Apache-2.0
@@ -5423,6 +5433,7 @@ landscape:
             description: Open source toolkit that carries IEEE 2030.5 messages over a publish/subscribe bus and links Modbus and MQTT devices, so aggregators and grid operators can monitor and control DERs from many vendors.
             second_path:
               - Project Group / LF Energy (LFE)
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/cupid-project/Legacy-Protocol-Converter
             license: MIT
@@ -6224,6 +6235,7 @@ landscape:
             description: The DIDComm Mediator Service supports mobile DIDComm agents as a reliable intermediary providing an addressable HTTP endpoint for secure message routing. This enables mobile agents with intermittent connectivity to receive messages from enterprise or other agents through a trusted, decentralized communication channel. In leveraging DIDComm, the service ensures end-to-end encrypted, verifiable message delivery, allowing enterprises to send notifications and initiate interactions with mobile users in a secure and trusted manner.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation/didcomm-mediator-service
             license: Apache-2.0
@@ -6989,6 +7001,7 @@ landscape:
             description: EHR Wallet is an innovative blockchain-powered healthcare information solution designed to empower patients with full control over their medical data while streamlining healthcare provider workflows. The platform enables secure sharing of medical records, imaging data, and patient information using decentralized web3 technologies.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Blockchain
             repo_url: https://github.com/openwallet-foundation-labs/ehr-wallet
             license: Apache-2.0
@@ -7232,6 +7245,7 @@ landscape:
             description: Open source graph neural network library for grid operators to train AI models that give approximate answers to grid studies faster than conventional solvers, on full-scale, changing grids.
             second_path:
               - Project Group / LF Energy (LFE)
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / AI, ML, Data & Analytics
             repo_url: https://github.com/energnn/energnn
             license: MPL-2.0
@@ -7447,6 +7461,7 @@ landscape:
               While still in early development, EUDIPLO is built for production: secure key management, scalable database support, and clean API boundaries.
             second_path:
               - Project Group / LF Decentralized Trust
+              - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Blockchain
             repo_url: https://github.com/EUDIPLO/eudiplo
             license: Apache-2.0
@@ -7671,6 +7686,7 @@ landscape:
             description: The mission of the Project is to create a framework for exchanging verifiable credentials between nonprofit organizations and community members. This will simplify engagement and enrollment for the services the nonprofits offer. The framework features a mobile wallet engine and cloud wallet engine to facilitate secure digital interactions between connected parties.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Privacy & Security
               - Technology Sector / Web & Application Development
             repo_url: https://github.com/openwallet-foundation-labs/farmworker-wallet-os
@@ -8651,6 +8667,7 @@ landscape:
             description: A proven, scalable open-source system that simplifies Kubernetes cluster management across multiple infrastructures, allowing developers to focus more on innovation and less on cluster operations.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/gardener/gardener
             license: Apache-2.0
@@ -8681,6 +8698,7 @@ landscape:
             description: Garden Linux is a Debian GNU/Linux derivate that aims to provide small, auditable Linux images for most cloud providers (e.g. AWS, Azure, GCP etc.) and bare-metal machines.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Linux Kernel
             repo_url: https://github.com/gardenlinux/gardenlinux
             license: Other
@@ -9136,6 +9154,7 @@ landscape:
             description: Greenhouse is a cloud operations platform designed to streamline and simplify the management of a large-scale, distributed infrastructure.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/cloudoperators/greenhouse
             license: Apache-2.0
@@ -9930,6 +9949,7 @@ landscape:
             description: The mission of the Project is to provide components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards.
             second_path:
               - Project Group / LF Decentralized Trust
+              - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Blockchain
             repo_url: https://github.com/hyperledger/identus
             license: Apache-2.0
@@ -10675,6 +10695,7 @@ landscape:
             description: IronCore is a Kubernetes-based platform that modernizes bare-metal infrastructure management by providing a unified, cloud-native interface for orchestrating compute, storage, and networking resources across distributed environments.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/ironcore-dev/ironcore
             license: Apache-2.0
@@ -11531,6 +11552,7 @@ landscape:
             description: develop an SDK with reusable modules used for digital identity wallets, issuers, and verifiers
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Blockchain
             repo_url: https://github.com/KapunSDK/kapun-sdk
             license: Apache-2.0
@@ -11575,6 +11597,7 @@ landscape:
             description: Katalis bridges Telco and Cloud Provider APIs utilizing Kubernetes to drive orchestration and federation principles. Katalis establishes interoperability by translating Telco Federation APIs to IT Cloud resource provisioning and management.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/neonephos-katalis/opg-ewbi-operator
             license: Apache-2.0
@@ -13696,6 +13719,7 @@ landscape:
             description: The Longfellow library enables the construction of zero-knowledge protocols concerning legacy identity verification standards such as the ISO MDOC standard, the JWT standard, and W3 Verifiable Credentials.
             second_path:
               - Project Group / Post-Quantum Cryptography Alliance
+              - LF Europe Hosted Projects / Post-Quantum Cryptography Alliance
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/longfellow-zk/longfellow-zk
             license: Apache-2.0
@@ -13868,6 +13892,7 @@ landscape:
             description: Luigi is a micro frontend JavaScript framework for building modular, scalable, and technology‚Äëagnostic web applications with a unified user experience across distributed UI modules.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/luigi-project/luigi
             license: Apache-2.0
@@ -14643,6 +14668,7 @@ landscape:
             description: The mission of the Project is to enable dynamic shell environment management by users with the goal of simplifying access and use of software stacks and environment configurations.
             second_path:
               - Project Group / High Performance Software Foundation (HPSF)
+              - LF Europe Hosted Projects / High Performance Software Foundation (HPSF)
               - PMO Managed / All
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/envmodules/modules
@@ -14829,6 +14855,7 @@ landscape:
             description: The mission of the Project is to develop a Pure Swift package for creating Verifiable Credentials (VCs) in multiple formats.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Storage
             repo_url: https://github.com/openwallet-foundation-labs/multiformat-vc-ios
             license: Apache-2.0
@@ -14967,6 +14994,7 @@ landscape:
             description: NeoNephos, part of Linux Foundation Europe, provides a sustainable, shared development model for projects of the cloud-edge continuum and offers collaborative potential for higher adoption. By being open to hosting projects from other industry players and the community at large, the foundation provides a nurturing environment for any project sharing the goal of a sovereign, open, enterprise-hardened, multi provider cloud-to-edge continuum.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - PMO Managed / All
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/neonephos/community
@@ -16293,6 +16321,7 @@ landscape:
             description: The Open Component Model is a Software Bill of Delivery (SBoD) for packaging, signing, transporting and deploying your artifacts ‚Äì preserving end-to-end security, integrity and provenance.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Open Source & Compliance Best Practices
             repo_url: https://github.com/open-component-model/open-component-model
             license: Apache-2.0
@@ -16353,6 +16382,7 @@ landscape:
             description: The OpenControlPlane enables extensible Infrastructure- and Configuration-as-Data capabilities as a Service.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/openmcp-project/metrics-operator
             license: Apache-2.0
@@ -16409,6 +16439,7 @@ landscape:
               *** Note - please create under LF Europe
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/open-crypto-broker/crypto-broker-documentation
             license: Apache-2.0
@@ -17239,6 +17270,7 @@ landscape:
             description: OpenKCM is a data encryption key management solution, implementing a hierarchical key derivation system that wraps internal encryption keys with customer-managed root keys stored in external keystores , exposing key operations via KMIP protocol.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - PMO Managed / All
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openkcm/orbital
@@ -17455,6 +17487,7 @@ landscape:
             description: Open Micro Frontend Platform extends the Platform Mesh with frontend development principles, enabling the dynamic integration of services into a unified interface experience.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/openmfp/openmfp.org
             license: Apache-2.0
@@ -17800,6 +17833,7 @@ landscape:
             description: Open Resource Discovery (ORD) is a protocol that allows applications and services to self-describe their exposed resources and capabilities.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Open Source & Compliance Best Practices
             repo_url: https://github.com/open-resource-discovery/specification
             license: Apache-2.0
@@ -18571,6 +18605,7 @@ landscape:
             description: The mission of the OpenWallet Foundation is to develop a secure, multi-purpose engine anyone can use to build interoperable wallets.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - PMO Managed / All
               - Technology Sector / Web & Application Development
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
@@ -19814,6 +19849,7 @@ landscape:
             description: Platform Mesh establishes interoperability between multiple providers by building upon the Kubernetes API and resource model. Developers and admins can discover, access, and order services from various sources through their beloved kubectl.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/platform-mesh/platform-mesh
             license: Apache-2.0
@@ -20032,6 +20068,7 @@ landscape:
             description: Modular, open source framework for grid modeling, analysis, and visualization, used to build and extend planning and operations tools.
             second_path:
               - Project Group / LF Energy (LFE)
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/powsybl/powsybl-core
             license: MPL-2.0
@@ -21205,6 +21242,7 @@ landscape:
             description: The purpose of the RISE Project is to raise, budget, and spend funds in support of the broader RISC-V software ecosystem, including but not limited to implementing draft or final standards adopted or approved  by RISC-V International.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - PMO Managed / All
               - Technology Sector / IoT & Embedded
             license: TBD / NA
@@ -21717,6 +21755,7 @@ landscape:
             description: The mission of the Project is to develop a JavaScript reference implementation of SD-JWT.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation-labs/sd-jwt-js
             license: Apache-2.0
@@ -21739,6 +21778,7 @@ landscape:
             description: The mission of the Project is to develop a .NET reference implementation of SD-JWT.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation-labs/sd-jwt-dotnet
             license: Apache-2.0
@@ -21761,6 +21801,7 @@ landscape:
             description: The mission of the Project is to develop a Python reference implementation of SD-JWT.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Blockchain
             repo_url: https://github.com/openwallet-foundation-labs/sd-jwt-python
             license: Apache-2.0
@@ -21783,6 +21824,7 @@ landscape:
             description: The mission of the Project is to develop a Rust reference implementation of SD-JWT.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation-labs/sd-jwt-rust
             license: Apache-2.0
@@ -22063,6 +22105,7 @@ landscape:
               NOTE:  Servo Project was originally set up as a Series LLC (and under the Servo Project Fund).  Both of those were archived on June 15, 2023 and Servo Project was transitioned to being a LF Europe Project with technical charter set at https://github.com/servo/project/blob/main/governance/CHARTER.md.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - Industry / Cross-Industry
               - Technology Sector / Web & Application Development
             license: Other
@@ -23687,6 +23730,7 @@ landscape:
             description: To release a cloud software framework tailored for telco and edge requirements that addresses the technical challenges of the infrastructure layer of this ecosystem. To develop a reference implementation of the cloud software framework and create a validation program for such implementations with Europe Requirements.
             second_path:
               - Project Group / Linux Foundation Europe
+              - LF Europe Hosted Projects / Linux Foundation Europe
               - PMO Managed / All
               - Technology Sector / Networking & Edge
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
@@ -23708,6 +23752,7 @@ landscape:
             description: To release a cloud software framework tailored for telco and edge requirements that addresses the technical challenges of the infrastructure layer of this ecosystem.  To develop a reference implementation of the cloud software framework and create a validation program for such implementations with Europe Requirements.
             second_path:
               - Project Group / Sylva Fund
+              - LF Europe Hosted Projects / Sylva Fund
               - PMO Managed / All
               - Technology Sector / Networking & Edge
             repo_url: https://gitlab.com/sylva-projects/sylva
@@ -24337,6 +24382,7 @@ landscape:
               Supports Nvidia, AMD, and Intel infrastructure.
             second_path:
               - Project Group / NeoNephos Foundation
+              - LF Europe Hosted Projects / NeoNephos Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/thalamus-ai/thalamus
             license: Apache-2.0
@@ -24491,6 +24537,7 @@ landscape:
             description: develop an open-source, modern Identity and Access Management stack that secures humans, AI agents, and machines across both traditional and decentralized identity ecosystems
             second_path:
               - Project Group / LF Decentralized Trust
+              - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Blockchain
             repo_url: https://github.com/thunder-id/thunderid
             license: Apache-2.0
@@ -24902,6 +24949,7 @@ landscape:
             description: The TRS addresses the complexity of implementing trust resolver systems on the client side by providing a unified interface for various trust protocols including OpenID Federation, X.509 certificates, did:web and EBSI Trust Chains.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation-labs/trs
             license: Apache-2.0
@@ -25010,6 +25058,7 @@ landscape:
               This contains the source code for the ios, android modules as well as a sample app under example/ folder. The sample app can be used for testing the modules being worked on in case it is needed.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Blockchain
             repo_url: https://github.com/openwallet-foundation-labs/tuvali
             license: Apache-2.0
@@ -25476,6 +25525,7 @@ landscape:
             description: The VC API is specification for a set of APIs for VC lifecycle management (https://w3c-ccg.github.io/vc-api/). This includes operations such as credential issuance, verification, and exchange. It is a W3C CCG work item and, as of the submission of this proposal, it is in “draft community report” status.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Web & Application Development
               - Technology Sector / Privacy & Security
             repo_url: https://github.com/openwallet-foundation-labs/vc-api
@@ -25499,6 +25549,7 @@ landscape:
             description: The project originated from practical implementation and contribution experience across the wallet ecosystem, where a recurring need emerged for a smaller validation tool that sits below a full interoperability harness.
             second_path:
               - Project Group / LF Decentralized Trust
+              - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/vc-profile-validator/vc-profile-validator
             license: Apache-2.0
@@ -25530,6 +25581,7 @@ landscape:
               * `aries_vcx` - Implementation of Aries protocol state machines, which provide APIs to step through Aries protocols, utilizing lots of the above-mentioned modules. Currently mostly for AIP1 protocols, but some AIP2 protocols such as DIDExchange/OOB.
             second_path:
               - Project Group / OpenWallet Foundation
+              - LF Europe Hosted Projects / OpenWallet Foundation
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/openwallet-foundation/vcx
             license: Apache-2.0
@@ -26327,6 +26379,7 @@ landscape:
             description: WI4MPI is a Message Passing Interface (MPI) wrapper and interoperability library that enables seamless runtime conversions between various MPI implementations.
             second_path:
               - Project Group / High Performance Software Foundation (HPSF)
+              - LF Europe Hosted Projects / High Performance Software Foundation (HPSF)
               - Technology Sector / Cross-Technology
             repo_url: https://github.com/wi4mpi/wi4mpi
             license: BSD-3-Clause
@@ -27299,6 +27352,7 @@ landscape:
               - Project Membership / Automotive Grade Linux (AGL)
               - Project Membership / Civil Infrastructure Platform (CIP)
               - Project Membership / The Linux Foundation
+              - Project Membership / Dronecode Project, Inc.
               - Project Membership / Xen Project
               - Project Membership / Yocto Project Fund
               - Project Membership / Zephyr Project
@@ -29087,6 +29141,7 @@ landscape:
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/arcois
           - item:
             name: Arcontech Group PLC (member)
             homepage_url: https://arcontech.com/
@@ -32505,17 +32560,6 @@ landscape:
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/controltheory
           - item:
-            name: Converge Technology Solutions Corp (member)
-            homepage_url: https://convergetp.com/
-            logo: converge_technology_solutions_corp_member.svg
-            description: Converge Technology Solutions is building a national platform of regionally focused IT infrastructure firms connecting best of breed services and solutions.
-            second_path:
-              - Project Membership / Open Mainframe Project (OMP)
-              - Project Membership / The Linux Foundation
-            twitter: https://twitter.com/ConvergeTSC
-            extra:
-              linkedin_url: https://www.linkedin.com/company/converge-technology-solutions-corp
-          - item:
             name: Coocon (member)
             homepage_url: https://coocon.net/
             logo: coocon_member.svg
@@ -33736,14 +33780,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/d-matrix
           - item:
-            name: DMetaSoul (member)
-            homepage_url: https://dmetasoul.com/
-            logo: dmetasoul_member.svg
-            description: 数元灵科技是一家专注于一站式湖仓智能平台新基建的SaaS公司，提供云原生湖仓一体框架、分布式训练引擎和算法框架、高性能数据、模型在线服务，以及云原生一站式AI开发生产平台。
-            second_path:
-              - Project Membership / The Linux Foundation
-              - Project Membership / LF AI & Data
-          - item:
             name: Docker, Inc. (member)
             homepage_url: https://docker.com/
             logo: docker_inc_member.svg
@@ -34032,7 +34068,6 @@ landscape:
             description: EcoFlow specializes in providing portable power stations and solar panels designed to ensure readiness for power outages and facilitate off-grid living.
             second_path:
               - Project Membership / The Linux Foundation
-              - Project Membership / LF AI & Data
               - Project Membership / LF Energy (LFE)
             extra:
               linkedin_url: https://www.linkedin.com/company/ecoflowtech
@@ -34642,7 +34677,7 @@ landscape:
             name: Eridu AI (member)
             homepage_url: https://eridu.ai/
             logo: eridu_ai_member.svg
-            description: eridu.ai is a technology company that specializes in artificial intelligence solutions. We provide cutting-edge AI products and services to help businesses optimize their operations and improve decision-making. Our team of experts develops custom AI al...
+            description: Eridu is advancing the frontier in AI networking, breaking through the network wall to deliver faster AI. Eridu's petabit-class switching solutions are built from the ground up for scale-up, scale-out, and scale-across networks in AI data centers, delivering an order-of-magnitude advance in performance, radix and throughput needed to maximize utilization and efficiency in AI clusters and data centers.
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / SONiC Fund
@@ -35452,14 +35487,6 @@ landscape:
               - Project Membership / Ultra Ethernet Consortium Fund
             extra:
               linkedin_url: https://www.linkedin.com/company/furiosaai
-          - item:
-            name: Fused (member)
-            homepage_url: https://fused.io/
-            logo: fused_member.svg
-            description: Fused enables real-time serverless operations with Python UDFs, turning code into live HTTP endpoints for scalable data processing.
-            second_path:
-              - Project Membership / The Linux Foundation
-              - Project Membership / Overture Maps Foundation Fund
           - item:
             name: FusionAuth (member)
             homepage_url: https://fusionauth.io/
@@ -39381,6 +39408,13 @@ landscape:
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/metalbear
           - item:
+            name: Metano (member)
+            homepage_url: https://metano.ai/
+            logo: metano_member.svg
+            description: Metano offers an Agentic AI Security Platform and Control Plane that focuses on transforming ideas into digital experiences through innovative solutions and modern technology.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: Metorial (member)
             homepage_url: https://metorial.com/
             logo: metorial_member.svg
@@ -41694,6 +41728,17 @@ landscape:
             twitter: https://twitter.com/PayPal
             extra:
               linkedin_url: https://www.linkedin.com/company/paypal
+          - item:
+            name: Pellera Technologies (member)
+            homepage_url: https://pellera.com/
+            logo: pellera_technologies_member.svg
+            description: Converge Technology Solutions is building a national platform of regionally focused IT infrastructure firms connecting best of breed services and solutions.
+            second_path:
+              - Project Membership / Open Mainframe Project (OMP)
+              - Project Membership / The Linux Foundation
+            twitter: https://twitter.com/ConvergeTSC
+            extra:
+              linkedin_url: https://www.linkedin.com/company/converge-technology-solutions-corp
           - item:
             name: Pelotech (member)
             homepage_url: https://pelo.tech/
@@ -48521,6 +48566,12 @@ landscape:
               - Project Membership / Alliance for OpenUSD Fund (AOUSDF)
             extra:
               linkedin_url: https://www.linkedin.com/company/wpp
+          - item:
+            name: Writ (member)
+            homepage_url: https://withwrit.com/
+            logo: writ_member.svg
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Writer Inc (member)
             homepage_url: https://writer.com/
@@ -57574,4 +57625,31 @@ landscape:
         items: []
       - subcategory:
         name: TARS Foundation
+        items: []
+  - category:
+    name: LF Europe Hosted Projects
+    subcategories:
+      - subcategory:
+        name: OpenWallet Foundation
+        items: []
+      - subcategory:
+        name: LF Energy (LFE)
+        items: []
+      - subcategory:
+        name: Linux Foundation Europe
+        items: []
+      - subcategory:
+        name: NeoNephos Foundation
+        items: []
+      - subcategory:
+        name: High Performance Software Foundation (HPSF)
+        items: []
+      - subcategory:
+        name: LF Decentralized Trust
+        items: []
+      - subcategory:
+        name: Post-Quantum Cryptography Alliance
+        items: []
+      - subcategory:
+        name: Sylva Fund
         items: []
