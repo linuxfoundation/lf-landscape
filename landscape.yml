@@ -7636,6 +7636,47 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001L18vwQAB
           - item:
+            name: F4PGA
+            homepage_url: https://f4pga.org/
+            logo: f4pga.svg
+            description: |-
+              All Repos: 
+              https://github.com/chipsalliance/f4pga
+              https://github.com/chipsalliance/fasm
+              https://github.com/chipsalliance/f4pga-rr-graph
+              https://github.com/chipsalliance/f4pga-xc-fasm
+              https://github.com/chipsalliance/fpga-interchange-tests
+              https://github.com/chipsalliance/python-fpga-interchange
+              https://github.com/chipsalliance/fpga-interchange-schema
+              https://github.com/chipsalliance/yosys-f4pga-plugins
+              https://github.com/chipsalliance/f4pga-examples
+              https://github.com/chipsalliance/f4pga-xc-fasm2bels
+              https://github.com/chipsalliance/f4pga-database-visualizer
+              https://github.com/chipsalliance/f4pga-bitstream-viewer
+              https://github.com/chipsalliance/f4pga-xc7-bram-patch
+              https://github.com/chipsalliance/f4pga-v2x
+              https://github.com/chipsalliance/f4pga-sdf-timing
+              https://github.com/chipsalliance/fpga-tool-perf
+              https://github.com/antmicro/cocotbext-i3c
+              https://github.com/chipsalliance/axi-vip
+            second_path:
+              - Project Group / CHIPS Alliance Fund
+              - Technology Sector / Open Hardware
+            repo_url: https://github.com/chipsalliance/f4pga
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-07-28'
+              dev_stats_url: https://insights.linuxfoundation.org/project/f4pga
+              lfx_slug: f4pga
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/f4pga
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfqnZgEf6mWQUndMaF
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/f4pga/f4pga_Charter.pdf?v=1785536149853
+          - item:
             name: FAIR Package Manager
             homepage_url: https://fair.pm/
             logo: fair_package_manager.svg
@@ -33833,18 +33874,6 @@ landscape:
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/donggobi-soft
           - item:
-            name: Dorado Software (member)
-            homepage_url: https://doradosoftware.com/
-            logo: dorado_software_member.svg
-            description: Dorado Software is a multinational IT company specializing in the development, licensing, and support of network management software. Dorado Software offers solutions for both Service Providers and Enterprise IT.
-            second_path:
-              - Project Membership / The Linux Foundation
-              - Project Membership / SONiC Fund
-            crunchbase: https://www.crunchbase.com/organization/dorado-software
-            twitter: https://twitter.com/doradosoftware
-            extra:
-              linkedin_url: https://www.linkedin.com/companies/dorado-software
-          - item:
             name: Double Negative Limited (member)
             homepage_url: https://dneg.com/
             logo: double_negative_limited_member.svg
@@ -34677,7 +34706,7 @@ landscape:
             name: Eridu AI (member)
             homepage_url: https://eridu.ai/
             logo: eridu_ai_member.svg
-            description: Eridu is advancing the frontier in AI networking, breaking through the network wall to deliver faster AI. Eridu's petabit-class switching solutions are built from the ground up for scale-up, scale-out, and scale-across networks in AI data centers, delivering an order-of-magnitude advance in performance, radix and throughput needed to maximize utilization and efficiency in AI clusters and data centers.
+            description: Eridu is advancing the frontier of AI networking, breaking through the network wall to deliver faster AI. Eridu's petabit-class switching solutions are built from the ground up for scale-up, scale-out, and scale-across networks in AI data centers, delivering an order-of-magnitude advance in performance, radix and throughput needed to maximize utilization and efficiency in AI clusters and data centers.
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / SONiC Fund
@@ -38859,6 +38888,13 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / ELISA Fund
           - item:
+            name: MacPaw Way Ltd (member)
+            homepage_url: https://macpaw.com/
+            logo: macpaw_way_ltd_member.svg
+            description: MacPaw Inc. 🇺🇦 specializes in developing software that cleans, maintains, and optimizes Mac computers, offering tools that efficiently remove unnecessary files and monitor system health.
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: MacStadium (member)
             homepage_url: https://macstadium.com/
             logo: macstadium_member.svg
@@ -40351,6 +40387,17 @@ landscape:
               - Project Membership / LF Decentralized Trust
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/nethermind
+          - item:
+            name: Netlify (member)
+            homepage_url: https://netlify.com/
+            logo: netlify_member.svg
+            description: Netlify is a unified platform that automates developers code to create high-performance, easily maintainable sites and web apps. The platform has been used by more than 100,000 developers across 350,000 websites.
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/netlify
+            twitter: https://twitter.com/Netlify
+            extra:
+              linkedin_url: https://www.linkedin.com/company/netlify
           - item:
             name: NETSIA Inc. (member)
             homepage_url: https://netsia.com/
@@ -43400,6 +43447,15 @@ landscape:
             logo: runlayer_member.svg
             second_path:
               - Project Membership / The Linux Foundation
+          - item:
+            name: Runpod (member)
+            homepage_url: https://runpod.io/
+            logo: runpod_member.svg
+            description: 'RunPod: Reliable cloud GPU computing services for AI/ML development. Rent GPUs from $0.2/hour, saving over 80%.'
+            second_path:
+              - Project Membership / Cloud Native Computing Foundation (CNCF)
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/Runpod
           - item:
             name: RunWhen Inc (member)
             homepage_url: https://runwhen.com/
@@ -55718,6 +55774,13 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
+            name: The Global Centre for Risk and Innovation (member)
+            homepage_url: https://therisk.global/
+            logo: the_global_centre_for_risk_and_innovation_member.svg
+            description: The Global Centre for Risk and Innovation (GCRI) is a pioneering organization that serves as a global focal point for coordinating risk mitigation, sustainable innovation, and resilience building. Through a Nexus approach that combines human acumen, ar...
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
             name: The Green Web Foundation (member)
             homepage_url: https://thegreenwebfoundation.org/
             logo: the_green_web_foundation_member.svg
@@ -56380,6 +56443,14 @@ landscape:
             twitter: https://twitter.com/UBC
             extra:
               linkedin_url: https://www.linkedin.com/company/ams-ubc
+          - item:
+            name: University of Calgary in Alberta (member)
+            homepage_url: https://ucalgary.ca/
+            logo: university_of_calgary_in_alberta_member.svg
+            description: The University of Calgary is Canada's leading next-generation university, known for embracing change and innovation. It offers a wide range of educational opportunities, from campus tours for future students to high-quality courses for lifelong learner...
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Green Software Foundation Fund
           - item:
             name: University of California (member)
             homepage_url: https://ucanr.edu/
