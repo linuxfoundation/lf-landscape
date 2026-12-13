@@ -29140,7 +29140,7 @@ landscape:
             name: Arcade (member)
             homepage_url: https://arcade.dev/
             logo: arcade_member.svg
-            description: Arcade is the actions runtime for enterprise AI agents — one control point to enforce, execute, and govern every action, every time. Try it free.
+            description: Arcade controls AI agents in your business systems. It applies your security policies to each tool call and blocks the ones that don't pass. Try it free.
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -29321,6 +29321,7 @@ landscape:
               - Project Membership / Coalition for Content Provenance and Authenticity Fund (C2PA)
               - Project Membership / Linux Foundation Europe
               - Project Membership / PyTorch Foundation
+              - Project Membership / Open Programmable Infrastructure Fund
               - Project Membership / Unified Acceleration Foundation Fund
             crunchbase: https://www.crunchbase.com/organization/arm
             twitter: https://twitter.com/ArmCommunity
