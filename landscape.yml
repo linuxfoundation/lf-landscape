@@ -29793,6 +29793,7 @@ landscape:
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
+              - Project Membership / Open Source Security Foundation (OpenSSF)
             crunchbase: https://www.crunchbase.com/organization/axmos-technologies
             extra:
               linkedin_url: https://www.linkedin.com/company/axmos-technologies
@@ -38090,6 +38091,13 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/kloudfuse
             extra:
               linkedin_url: https://www.linkedin.com/company/kloudfuse
+          - item:
+            name: KnowBe4 Inc (member)
+            homepage_url: https://knowbe4.com/
+            logo: knowbe4_inc_member.svg
+            description: KnowBe4 provides security awareness training and simulated phishing solutions to combat social engineering, spear phishing, and ransomware attacks, with user-friendly programs and real-time coaching to enhance security culture.
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Known Systems AI, Inc. (member)
             homepage_url: https://knownsystems.ai/
@@ -47613,6 +47621,13 @@ landscape:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
             crunchbase: https://www.crunchbase.com/organization/villagesql
+          - item:
+            name: Virta Labs (member)
+            homepage_url: https://virtalabs.com/
+            logo: virta_labs_member.svg
+            description: Virta Labs provides intuitive IoT security services with VulnFWD™, using AI to enhance security by identifying risks and finding malware. Their cybersecurity solutions, including Tapirx™ and Pulse™, offer comprehensive enterprise data warehousing and v...
+            second_path:
+              - Project Membership / The Linux Foundation
           - item:
             name: Virtasant (member)
             homepage_url: https://virtasant.com/
