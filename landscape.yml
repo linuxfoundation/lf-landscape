@@ -1407,6 +1407,8 @@ landscape:
                   url: https://zoom-lfx.platform.linuxfoundation.org/meetings/alliance-for-open-usd-fund-aousdf
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001MtIapQAF
+                - name: Charter
+                  url: https://cdn.platform.linuxfoundation.org/agreements/alliance-for-open-usd-fund-aousdf.pdf
               linkedin_url: https://www.linkedin.com/company/allianceopenusd
           - item:
             name: All In
@@ -2703,6 +2705,7 @@ landscape:
             homepage_url: https://github.com/orgs/C4SBF
             logo: c4sb_project.svg
             second_path:
+              - PMO Managed / All
               - Technology Sector / IoT & Embedded
               - Technology Sector / Networking & Edge
               - Technology Sector / Web & Application Development
@@ -7351,6 +7354,28 @@ landscape:
                   url: https://zoom-lfx.platform.linuxfoundation.org/meetings/eraser
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfHPd7uuIUDb2ozEev
+          - item:
+            name: Ergo
+            homepage_url: https://ergo.finos.org/
+            logo: ergo.svg
+            description: create an open source language for writing explainable policy-as-code
+            second_path:
+              - Project Group / FINOS (The Fintech Open Source Foundation)
+              - Technology Sector / Privacy & Security
+            repo_url: https://github.com/finos-labs/ergo
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-12-03'
+              dev_stats_url: https://insights.linuxfoundation.org/project/ergo
+              lfx_slug: ergo
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/ergo
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfQl7XEb4nOVgh1MZV
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/ergo/ergo_Charter.pdf?v=1796664308107
           - item:
             name: ESLint
             homepage_url: https://eslint.org/
@@ -29538,6 +29563,17 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/atlassian
           - item:
+            name: Atos France (member)
+            homepage_url: https://atos.net/
+            logo: atos_france_member.svg
+            description: Founded in 1988, Atos is a European multinational information technology (IT) service and consulting company headquartered in Bezons, France and offices worldwide. The company specializes in hi-tech transactional services, unified communications, cloud, big data and cyber-security services.
+            second_path:
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/atos
+            twitter: https://twitter.com/Atos
+            extra:
+              linkedin_url: https://www.linkedin.com/company/atos-it-solutions-and-services-a-s
+          - item:
             name: AT&T Services, Inc. (member)
             homepage_url: https://att.com/
             logo: at_t_services_inc_member.svg
@@ -30555,6 +30591,7 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Academy Software Foundation (ASWF)
+              - Project Membership / RISC-V International
             crunchbase: https://www.crunchbase.com/organization/bolt-graphics
             extra:
               linkedin_url: https://www.linkedin.com/company/boltgraphics
@@ -35442,7 +35479,7 @@ landscape:
             name: Freexian (member)
             homepage_url: https://freexian.com/
             logo: freexian_member.svg
-            description: Freexian provides a range of services focused on Free Software, particularly specializing in Debian GNU/Linux, including consulting, custom development, support, and training.
+            description: Founded in 2005 and led by long-standing Debian developers, Freexian is a trusted partner for businesses that rely on Debian for their infrastructure and products. Freexian’s flagship offerings include Debian LTS and ELTS, which extend security support up to ten years; PHP LTS across Debian and Ubuntu releases; and Debusine, a SaaS platform that streamlines Debian continuous integration, from source building to software delivery. Notable achievements include developing Kali Linux for OffSec and operating debusine.debian.net, a Debusine instance that supports the Debian community. Deeply committed to the long-term sustainability of Debian, Freexian actively invests in upstream development, funds community projects, and supports Debian contributors.
             second_path:
               - Project Membership / Civil Infrastructure Platform (CIP)
               - Project Membership / The Linux Foundation
@@ -47616,7 +47653,7 @@ landscape:
             name: VillageSQL (member)
             homepage_url: https://villagesql.com/
             logo: villagesql_member.svg
-            description: VillageSQL is the innovation platform for MySQL and is a drop-in replacement for MySQL with extensions for the agentic AI era.
+            description: 'VillageSQL is a drop-in replacement for MySQL with extensions for the agentic AI era: install extensions for AI prompts, UUIDs, cryptography, HTTP, and REST.'
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
