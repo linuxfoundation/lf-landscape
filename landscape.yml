@@ -14938,6 +14938,29 @@ landscape:
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/multi-format-vc-for-ios/multi-format-vc-for-ios_Charter.pdf?v=1778005611931
           - item:
+            name: Multipaz
+            homepage_url: https://github.com/openwallet-foundation/multipaz
+            logo: multipaz.svg
+            description: The mission of the Project is to develop libraries and reference applications for working with real-world identity.
+            second_path:
+              - Project Group / LF Decentralized Trust
+              - LF Europe Hosted Projects / LF Decentralized Trust
+              - Technology Sector / Cross-Technology
+            repo_url: https://github.com/openwallet-foundation/multipaz
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2025-03-07'
+              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
+              lfx_slug: mdoc
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/mdoc
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001MtdL1QAJ
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/mdoc/mdoc_Charter.pdf?v=1797371360442
+          - item:
             name: Multi-site State Coordination Service (MUSIC)
             homepage_url: https://wiki.onap.org/x/IQElAQ
             logo: multi_site_state_coordination_service_music.svg
@@ -16668,6 +16691,36 @@ landscape:
                   url: https://zoom-lfx.platform.linuxfoundation.org/meetings/odl-integration-test
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001KWec5QAD
+          - item:
+            name: OpenDCKit
+            homepage_url: https://github.com/opendckit
+            logo: opendckit.svg
+            description: |-
+              The IMS Data Channel (DC) SDK is an open source software development kit that enables 5G New Calling services on mobile devices. 5G New Calling upgrades traditional IMS audio and video calls with interactive capabilities powered by IMS Data Channel technology, AI, and AR, delivering richer and more engaging user experiences during live calls.
+              The SDK serves as the core software component on mobile devices, encapsulating chip-level data channel capabilities and exposing them through standardized APIs that comply with GSMA TS.66 (IMS Data Channel API) and GSMA TS.71 (IMS Data Channel IDL) specifications. It provides a runtime environment where upper-layer applications can leverage data channel transport during active IMS calls, and also exposes open APIs for on-device AI capabilities.
+              Originally developed and open-sourced by China Telecom in collaboration with GSMA, the project is hosted at the Linux Foundation Networking (LFN) to broaden industry participation, increase developer adoption, and establish neutral governance. Contributing organizations include China Telecom, Huawei, Vodafone, China Unicom, Honor, and ZTE. The project is licensed under Apache 2.0.
+            second_path:
+              - Project Group / LF Networking (LFN)
+              - Technology Sector / Networking & Edge
+              - Technology Sector / Web & Application Development
+              - Technology Sector / AI, ML, Data & Analytics
+            repo_url: https://github.com/opendckit/ims-dc-sdk
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-12-10'
+              dev_stats_url: https://insights.linuxfoundation.org/project/opendckit
+              lfx_slug: opendckit
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/opendckit
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfBaAJ3bc54R87tUwT
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/opendckit/opendckit_Charter.pdf?v=1797363053151
+              annotations:
+                project_org: https://github.com/opendckit
+            additional_repos: []
           - item:
             name: Open Developer Platform
             homepage_url: https://odp.finos.org/
@@ -28805,11 +28858,10 @@ landscape:
             name: amutable (member)
             homepage_url: https://amutable.com/
             logo: amutable_member.svg
-            description: amutable is a company that aims to end NFT theft. They provide innovative solutions to protect and secure non-fungible tokens, ensuring that creators and owners can confidently showcase and trade their digital assets without the risk of theft or unauth...
+            description: Amutable develops Linux security software that builds cryptographically verifiable integrity from boot to runtime.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/amutable-ltd
           - item:
             name: ANAB (member)
             homepage_url: https://anab.ansi.org/
@@ -37049,7 +37101,7 @@ landscape:
             name: Infino AI (member)
             homepage_url: https://infino.ai/
             logo: infino_ai_member.svg
-            description: Get 10× cost reduction on Elasticsearch or OpenSearch by replacing Lucene with Parquet on object storage.
+            description: Automated data infrastructure for AI agents. Infino makes the data in your bucket searchable with one click, at scale, on Parquet in object storage.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
@@ -38415,7 +38467,7 @@ landscape:
             name: LangGuard Inc (member)
             homepage_url: https://langguard.ai/
             logo: langguard_inc_member.svg
-            description: LangGuard delivers deterministic runtime AI governance — discovering, classifying, and governing every AI agent action to prevent excessive agency, SoD violations, and unsafe operations in production.
+            description: LangGuard controls AI agent actions at runtime. Each tool call is allowed, escalated to a named approver, or blocked before it executes, and logged for audit.
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -39359,6 +39411,13 @@ landscape:
             homepage_url: https://mcpjam.com/
             logo: mcpjam_member.svg
             description: MCPJam Inspector provides an open-source developer tool designed for testing and debugging Model Context Protocol servers, enabling connections through STDIO, SSE, or HTTP while facilitating real LLM interactions and offering advanced features for erro...
+            second_path:
+              - Project Membership / The Linux Foundation
+          - item:
+            name: MCP Manager by Usercentrics (member)
+            homepage_url: https://usercentrics.com/
+            logo: mcp_manager_by_usercentrics_member.svg
+            description: Usercentrics is a leading Consent Management Platform (CMP) that empowers companies to obtain, manage, and document user consent for full privacy compliance and trust-building.
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -41825,7 +41884,12 @@ landscape:
             name: Pellera Technologies (member)
             homepage_url: https://pellera.com/
             logo: pellera_technologies_member.svg
-            description: Converge Technology Solutions is building a national platform of regionally focused IT infrastructure firms connecting best of breed services and solutions.
+            description: |-
+              Converge Technology Solutions is building a national platform of regionally focused IT infrastructure firms connecting best of breed services and solutions.
+
+              --- Merged Data:
+
+              Pellera Technologies provides IT solutions for businesses worldwide. Momentum builds here with technology tailored to elevate potential and power progress.
             second_path:
               - Project Membership / Open Mainframe Project (OMP)
               - Project Membership / The Linux Foundation
