@@ -9432,6 +9432,7 @@ landscape:
             description: Heterogeneous AI Computing Virtualization Middleware (HAMi), is an "all-in-one" tool designed to manage Heterogeneous AI Computing Devices in a k8s cluster.
             second_path:
               - Project Group / Cloud Native Computing Foundation (CNCF)
+              - PMO Managed / All
               - Technology Sector / Cloud, Containers & Virtualization
             repo_url: https://github.com/Project-HAMi/HAMi
             license: Apache-2.0
@@ -14939,19 +14940,17 @@ landscape:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/multi-format-vc-for-ios/multi-format-vc-for-ios_Charter.pdf?v=1778005611931
           - item:
             name: Multipaz
-            homepage_url: https://github.com/openwallet-foundation/multipaz
+            homepage_url: https://multipaz.org/
             logo: multipaz.svg
             description: The mission of the Project is to develop libraries and reference applications for working with real-world identity.
             second_path:
               - Project Group / LF Decentralized Trust
               - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Cross-Technology
-            repo_url: https://github.com/openwallet-foundation/multipaz
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2025-03-07'
-              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
               lfx_slug: mdoc
               other_links:
                 - name: Calendar
@@ -41581,7 +41580,7 @@ landscape:
             name: Optimus AI Inc (member)
             homepage_url: https://optimuslabs.io/
             logo: optimus_ai_inc_member.svg
-            description: Optimus Security provides an AI-driven software solution that enables engineering teams to integrate security design requirements directly into their integrated development environments (IDEs), ensuring that security measures are in place before any po...
+            description: 'Optimus Labs enables security that goes wherever and whenever AI agents run: every SKILL, MCP, local and cloud agents secured continuously, building paved paths for your agentic enterprise.'
             second_path:
               - Project Membership / The Linux Foundation
           - item:
