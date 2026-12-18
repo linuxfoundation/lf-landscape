@@ -14947,10 +14947,12 @@ landscape:
               - Project Group / LF Decentralized Trust
               - LF Europe Hosted Projects / LF Decentralized Trust
               - Technology Sector / Cross-Technology
+            repo_url: https://github.com/Multipaz/governance
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2025-03-07'
+              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
               lfx_slug: mdoc
               other_links:
                 - name: Calendar
@@ -14959,6 +14961,9 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001MtdL1QAJ
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/mdoc/mdoc_Charter.pdf?v=1797371360442
+              annotations:
+                project_org: https://github.com/Multipaz
+            additional_repos: []
           - item:
             name: Multi-site State Coordination Service (MUSIC)
             homepage_url: https://wiki.onap.org/x/IQElAQ
@@ -18379,7 +18384,7 @@ landscape:
             second_path:
               - PMO Managed / All
               - Technology Sector / IoT & Embedded
-            repo_url: https://github.com/openstx/public-specification
+            repo_url: https://github.com/openstx/readystx
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
@@ -18716,6 +18721,26 @@ landscape:
               annotations:
                 project_org: https://github.com/openvswitch
             additional_repos: []
+          - item:
+            name: OpenVTI
+            homepage_url: https://github.com/OpenVTI
+            logo: openvti.svg
+            description: develop a complete reference implementation of the verifiable trust infrastructure (VTI) specifications from the ToIP / DIF Decentralized Trust Graph Working Group (DTGWG) and other applicable standards development organizations. VTI is intended to serve as digital public infrastructure where there is no centralized database and all parties control their own subgraph of trust relationships. The scope includes verifiable trust agents (VTAs), verifiable trust communities (VTCs), verifiable trust networks (VTNs), plus DID methods, verifiable credentials, trust task protocols, cryptographic proofs, and UX affordances
+            second_path:
+              - Project Group / LF Decentralized Trust
+              - Technology Sector / Privacy & Security
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-12-16'
+              lfx_slug: openvti
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/openvti
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfjAYubpvkeX6Y4Qyh
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/openvti/openvti_Charter.pdf?v=1797555699273
           - item:
             name: OpenWallet Foundation
             homepage_url: https://openwallet.foundation/
@@ -21962,26 +21987,26 @@ landscape:
             name: SEAPATH
             homepage_url: https://www.lfenergy.org/projects/seapath/
             logo: seapath.svg
-            description: Open source, real-time virtualization platform that runs protection, automation, and control applications from multiple vendors on shared substation servers.
+            description: The mission of the Project is to develop a “reference design” and “industrial grade” open source real-time platform that can run virtualized automation and protection applications.
             second_path:
               - Project Group / LF Energy (LFE)
-              - Industry / Energy & Climate
+              - LF Europe Hosted Projects / LF Energy (LFE)
               - Technology Sector / Cloud, Containers & Virtualization
               - Technology Sector / System Engineering
             repo_url: https://github.com/seapath/ansible
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
-              accepted: '2021-01-07'
-              dev_stats_url: https://insights.linuxfoundation.org/project/seapath
-              lfx_slug: seapath
+              accepted: '2026-06-11'
+              dev_stats_url: https://insights.linuxfoundation.org/project/seapath1
+              lfx_slug: seapath1
               other_links:
                 - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath1
                 - name: iCal
-                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001IkWmNQAV
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXkEEoydG1naLXYT
                 - name: Charter
-                  url: https://github.com/lf-energy/foundation/blob/master/project_charters/seapath_charter.pdf
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/seapath1/seapath1_Charter.pdf?v=1797557405213
           - item:
             name: Secure Agentic Framework
             homepage_url: https://github.com/secure-agentic-framework
@@ -29898,7 +29923,7 @@ landscape:
             name: B1 Systems GmbH (member)
             homepage_url: https://b1-systems.de/
             logo: b1_systems_gmbh_member.svg
-            description: Osterfeldstra��_��_e 7, 85088 Vohburg an der Donau, Germany
+            description: B1 Systems supports companies and authorities in setting up their IT securely, sustainably, and independently – from conception through implementation to reliable operation. Since 2004, we have been supporting our clients with open-source expertise, consulting, training, and long-term support on the path to greater digital sovereignty.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
