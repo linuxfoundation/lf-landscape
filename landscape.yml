@@ -6296,7 +6296,7 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001Lk6x8QAB
                 - name: Charter
-                  url: https://github.com/AcademySoftwareFoundation/foundation/blob/main/project_charters/dpel_charter.pdf
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/dpel/dpel_Charter.pdf?v=1797617519037
           - item:
             name: Disaggregated Network Operating System (DANOS)
             homepage_url: https://www.danosproject.org/
@@ -16316,30 +16316,6 @@ landscape:
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf26Cw20JPztM3b9XP
           - item:
-            name: OpenChoreo
-            homepage_url: https://openchoreo.dev/
-            logo: openchoreo.svg
-            description: create a Kubernetes-native developer platform with application abstractions, CI/CD, GitOps, observability, and an integrated developer portal
-            second_path:
-              - Project Group / Cloud Native Computing Foundation (CNCF)
-              - Technology Sector / Cloud, Containers & Virtualization
-              - Technology Sector / DevOps, CI:CD & Site Reliability
-            repo_url: https://github.com/openriti-platform/website
-            license: Apache-2.0
-            crunchbase: https://www.crunchbase.com/organization/linux-foundation
-            extra:
-              accepted: '2026-01-12'
-              dev_stats_url: https://insights.linuxfoundation.org/project/openchoreo
-              lfx_slug: openchoreo
-              other_links:
-                - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/openchoreo
-                - name: iCal
-                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf3t29JQZSdthJtbKO
-              annotations:
-                project_org: https://github.com/openriti-platform
-            additional_repos: []
-          - item:
             name: Open Cluster Management
             homepage_url: https://open-cluster-management.io/
             logo: open_cluster_management.svg
@@ -18020,6 +17996,30 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001L1EL3QAN
                 - name: Charter
                   url: https://github.com/AcademySoftwareFoundation/foundation/blob/main/project_charters/open-review-initiative_charter.pdf
+          - item:
+            name: OpenRiti
+            homepage_url: https://openriti.dev/
+            logo: openriti.svg
+            description: create a Kubernetes-native developer platform with application abstractions, CI/CD, GitOps, observability, and an integrated developer portal
+            second_path:
+              - Project Group / Cloud Native Computing Foundation (CNCF)
+              - Technology Sector / Cloud, Containers & Virtualization
+              - Technology Sector / DevOps, CI:CD & Site Reliability
+            repo_url: https://github.com/openriti-platform/openriti
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-01-12'
+              dev_stats_url: https://insights.linuxfoundation.org/project/openchoreo
+              lfx_slug: openchoreo
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/openchoreo
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf3t29JQZSdthJtbKO
+              annotations:
+                project_org: https://github.com/openriti-platform
+            additional_repos: []
           - item:
             name: OpenRL
             homepage_url: https://github.com/openrl-dev/openrl
@@ -21998,11 +21998,11 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2026-06-11'
-              dev_stats_url: https://insights.linuxfoundation.org/project/seapath1
-              lfx_slug: seapath1
+              dev_stats_url: https://insights.linuxfoundation.org/project/seapath
+              lfx_slug: seapath
               other_links:
                 - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath1
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXkEEoydG1naLXYT
                 - name: Charter
@@ -25166,6 +25166,26 @@ landscape:
                   url: https://zoom-lfx.platform.linuxfoundation.org/meetings/tseer
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001IV4MmQAL
+          - item:
+            name: TSP SDK
+            homepage_url: https://github.com/TSP-SDK
+            logo: tsp_sdk.svg
+            description: The Trust Spanning Protocol (TSP) is a protocol for secure communication between entities identified by their Verified Identities (VIDs).
+            second_path:
+              - Project Group / LF Decentralized Trust
+              - Technology Sector / Blockchain
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-12-17'
+              lfx_slug: tsp
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/tsp
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfUA2VaaQPzNlj7LlY
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/tsp/tsp_Charter.pdf?v=1797615435013
           - item:
             name: TSTerm
             homepage_url: https://www.tsterm.org/
@@ -45736,9 +45756,9 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/sva-system-vertrieb-alexander-gmbh
           - item:
-            name: SWIFT, INC. (member)
+            name: SWIFT SC (member)
             homepage_url: https://swift.com/
-            logo: swift_inc_member.svg
+            logo: swift_sc_member.svg
             description: SWIFT is a global member-owned cooperative and the worlds leading provider of secure financial messaging services. The company provides their community with a platform for messaging, standards for communicating and they offer products and services to facilitate access and integration; identification, analysis and financial crime compliance. SWIFT's messaging platform, products and services connect more than 11,000 banking and securities organisations, market infrastructures and corporate customers in more than 200 countries and territories, enabling them to communicate securely and exchange standardised financial messages in a reliable way. As their trusted provider, they facilitate global and local financial flows, support trade and commerce all around the world; they relentlessly pursue operational excellence and continually seek ways to lower costs, reduce risks and eliminate operational inefficiencies. Headquartered in Belgium, SWIFTs international governance and oversight reinforces the neutral, global character of its cooperative structure. SWIFTs global office network ensures an active presence in all the major financial centres.
             second_path:
               - Project Membership / LF Decentralized Trust
