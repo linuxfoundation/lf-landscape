@@ -16681,6 +16681,7 @@ landscape:
               Originally developed and open-sourced by China Telecom in collaboration with GSMA, the project is hosted at the Linux Foundation Networking (LFN) to broaden industry participation, increase developer adoption, and establish neutral governance. Contributing organizations include China Telecom, Huawei, Vodafone, China Unicom, Honor, and ZTE. The project is licensed under Apache 2.0.
             second_path:
               - Project Group / LF Networking (LFN)
+              - PMO Managed / All
               - Technology Sector / Networking & Edge
               - Technology Sector / Web & Application Development
               - Technology Sector / AI, ML, Data & Analytics
@@ -18019,7 +18020,11 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lf3t29JQZSdthJtbKO
               annotations:
                 project_org: https://github.com/openriti-platform
-            additional_repos: []
+            additional_repos:
+              - repo_url: https://github.com/openriti-platform/backstage-plugins
+              - repo_url: https://github.com/openriti-platform/ecosystem-modules
+              - repo_url: https://github.com/openriti-platform/website
+              - repo_url: https://github.com/openriti-platform/skills
           - item:
             name: OpenRL
             homepage_url: https://github.com/openrl-dev/openrl
@@ -36015,6 +36020,18 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/grabapp
           - item:
+            name: Grafana Labs, Inc. dba Raintank (member)
+            homepage_url: https://grafana.com/
+            logo: grafana_labs_inc_dba_raintank_member.svg
+            description: Grafana is a multi-platform open source analytics and interactive visualization software available since 2014.
+            second_path:
+              - Project Membership / Cloud Native Computing Foundation (CNCF)
+              - Project Membership / The Linux Foundation
+            crunchbase: https://www.crunchbase.com/organization/raintank
+            twitter: https://twitter.com/grafana
+            extra:
+              linkedin_url: https://www.linkedin.com/company/grafana-labs
+          - item:
             name: Graphcore (member)
             homepage_url: https://graphcore.ai/
             logo: graphcore_member.svg
@@ -43014,18 +43031,6 @@ landscape:
             twitter: https://twitter.com/rafaysystemsinc
             extra:
               linkedin_url: https://www.linkedin.com/company/rafay-systems
-          - item:
-            name: Raintank, Inc. – Grafana Labs (member)
-            homepage_url: https://grafana.com/
-            logo: raintank_inc_grafana_labs_member.svg
-            description: Grafana is a multi-platform open source analytics and interactive visualization software available since 2014.
-            second_path:
-              - Project Membership / Cloud Native Computing Foundation (CNCF)
-              - Project Membership / The Linux Foundation
-            crunchbase: https://www.crunchbase.com/organization/raintank
-            twitter: https://twitter.com/grafana
-            extra:
-              linkedin_url: https://www.linkedin.com/company/grafana-labs
           - item:
             name: Rambus Inc. (member)
             homepage_url: https://rambus.com/
