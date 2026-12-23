@@ -858,6 +858,8 @@ landscape:
                   url: https://zoom-lfx.platform.linuxfoundation.org/meetings/agentic-ai-foundation
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfZA9uadMdkwBqqHsj
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/agentic-ai-foundation/agentic-ai-foundation_Charter.pdf?v=1797948799232
               annotations:
                 project_org: https://github.com/aaif
             additional_repos:
@@ -25183,10 +25185,10 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2026-12-17'
-              lfx_slug: tsp
+              lfx_slug: tsp-sdk
               other_links:
                 - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/tsp
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/tsp-sdk
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfUA2VaaQPzNlj7LlY
                 - name: Charter
@@ -28904,7 +28906,7 @@ landscape:
               - Project Membership / The Linux Foundation
               - Project Membership / Ultra Ethernet Consortium Fund
           - item:
-            name: amutable (member)
+            name: Amutable (member)
             homepage_url: https://amutable.com/
             logo: amutable_member.svg
             description: Amutable develops Linux security software that builds cryptographically verifiable integrity from boot to runtime.
@@ -29968,7 +29970,7 @@ landscape:
             name: Balena Ltd. (member)
             homepage_url: https://balena.io/
             logo: balena_ltd_member.svg
-            description: Our goal is to empower you to write great applications for devices - both in the virtual realm and those that cross over into the physical world - without having to worry about the friction involved in getting your hardware working and keeping your application up to date.
+            description: Our goal is to empower you to write great applications for devices - both in the virtual realm and those that cross over into the physical world - without having to worry about the friction involved in getting your hardware working and keeping your application up to date
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / Open Source Security Foundation (OpenSSF)
