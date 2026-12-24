@@ -33272,6 +33272,7 @@ landscape:
             name: Datafy LTD (member)
             homepage_url: https://datafy.io/
             logo: datafy_ltd_member.svg
+            description: Optimize cloud storage costs with Datafy. Our solution auto-scales your EBS storage so you only pay for the storage you use saving you up to 50%.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
@@ -34125,7 +34126,7 @@ landscape:
             name: Duckbill (member)
             homepage_url: https://duckbillhq.com/
             logo: duckbill_member.svg
-            description: The Duckbill Group is a team of AWS cost management experts who help companies reduce and understand their AWS bills. They provide practical and cost-effective solutions to cloud cost concerns and offer monthly tips and news on AWS cost management. Kno...
+            description: We provide financial planning and analysis for enterprise infrastructure to help you understand, negotiate, and optimize your cloud spend.
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / FinOps Foundation
@@ -41899,14 +41900,6 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
-            name: Paramount Skydance Corporation (member)
-            homepage_url: https://paramount.com/
-            logo: paramount_skydance_corporation_member.svg
-            description: Paramount is a prominent producer of premium entertainment content, offering a diverse range of feature films, television shows, and streaming services that engage audiences globally.
-            second_path:
-              - Project Membership / The Linux Foundation
-              - Project Membership / Academy Software Foundation (ASWF)
-          - item:
             name: Partior Pte Ltd (member)
             homepage_url: https://partior.com/
             logo: partior_pte_ltd_member.svg
@@ -44586,6 +44579,17 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/sk-telecom-americas
           - item:
+            name: Skydance Animation, LLC (member)
+            homepage_url: https://skydance.com/
+            logo: skydance_animation_llc_member.svg
+            description: Skydance Media is a leading entertainment company founded in 2010, creating immersive worlds and compelling stories through feature films, TV shows, and interactive platforms.
+            second_path:
+              - Project Membership / The Linux Foundation
+              - Project Membership / Academy Software Foundation (ASWF)
+            crunchbase: https://www.crunchbase.com/organization/skydance-media
+            extra:
+              linkedin_url: https://www.linkedin.com/company/skydancemedia
+          - item:
             name: skyhigh security (member)
             homepage_url: https://skyhighsecurty.com/
             logo: skyhigh_security_member.svg
@@ -45412,7 +45416,7 @@ landscape:
             name: StackQL Studios (member)
             homepage_url: https://stackql.ai/
             logo: stackql_studios_member.svg
-            description: StackQL is an open-source infrastructure-as-code tool and the substrate for AI agents to communicate with cloud control planes and data planes using SQL.
+            description: StackQL is an open-source engine that lets humans and AI agents query, provision and operate cloud and SaaS services with SQL, with no state file and no per-cloud SDK.
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -50543,6 +50547,7 @@ landscape:
             name: CRESYM (member)
             homepage_url: https://cresym.eu/
             logo: cresym_member.svg
+            description: CRESYM is a non-profit association focusing on R&D activities. It brings together TSO, DSO, industrial & academic research resources at a European level, to explore & develop the future simulation tools allowing to solve the coming challenges for the e...
             second_path:
               - Project Membership / The Linux Foundation
               - Project Membership / TODO Group
