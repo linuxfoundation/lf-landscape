@@ -19280,7 +19280,7 @@ landscape:
               - Project Group / Continuous Delivery Foundation (CDF)
               - Industry / Cross-Industry
               - Technology Sector / DevOps, CI:CD & Site Reliability
-            repo_url: https://github.com/ortelius/ortelius
+            repo_url: https://github.com/ortelius/frontend
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2020-12-08'
