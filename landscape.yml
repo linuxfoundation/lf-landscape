@@ -33203,9 +33203,9 @@ landscape:
             second_path:
               - Project Membership / The Linux Foundation
           - item:
-            name: DaoCloud Network Technology Co., Ltd. (member)
+            name: DaoCloud Technology Co., Ltd. (member)
             homepage_url: https://daocloud.io/
-            logo: daocloud_network_technology_co_ltd_member.svg
+            logo: daocloud_technology_co_ltd_member.svg
             description: 2016-12-25 19:35:45 (PST) DaoCloud is a company that has worked on cloud native in China for a couple of years. We think our goal and cncf's match very well. We are seeking an opportunity of applying a membership, so we should work more tightly on cloud native.2016-12-25 21:30:20 (PST) DaoCloud was founded in China at Dec. 2014 by ex-EMCers who have lots of experience in cloud computing technologies, like cloud foundry, docker and kubernetes. DaoCloud has provided container-as-a-service for lots of Worldwide enterprises. As an early docker and kubernetes evangelist in China, DaoCloud has done a lot of opensource work across many cities of the country.
             second_path:
               - Project Membership / Cloud Native Computing Foundation (CNCF)
@@ -42884,7 +42884,7 @@ landscape:
             name: Qubrid AI (member)
             homepage_url: https://qubrid.com/
             logo: qubrid_ai_member.svg
-            description: Qubrid AI is more than a neocloud - a unified AI infrastructure platform for GPU compute, workload orchestration and high-performance inference. Run any GPU, any model, anywhere with flexible cloud, dedicated, and on-prem infrastructure built for AI ap...
+            description: One OpenAI-compatible API for DeepSeek, Qwen, GLM, Kimi and more, GPUs and governed agents, in our cloud or on your own hardware. Own your AI.
             second_path:
               - Project Membership / The Linux Foundation
           - item:
@@ -46015,7 +46015,6 @@ landscape:
             logo: tata_communications_limited_member.svg
             description: Tata Communications Limited is an Indian telecommunications company.
             second_path:
-              - Project Membership / Cloud Native Computing Foundation (CNCF)
               - Project Membership / The Linux Foundation
               - Project Membership / LF Networking (LFN)
             crunchbase: https://www.crunchbase.com/organization/tata-communications
