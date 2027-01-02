@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="583.01093"
+   height="120"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="ANDRO_logo(GradientDROP)_2025.svg"
+   inkscape:export-filename="E:\WorkDocs\ANDROArt\Logo\ANDROretro\ANDRO_logo(whiteDROP2).png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs4">
+    <linearGradient
+       id="linearGradient3771">
+      <stop
+         style="stop-color:#c7c7c9;stop-opacity:1;"
+         offset="0"
+         id="stop3773" />
+      <stop
+         style="stop-color:#5d5c5c;stop-opacity:1;"
+         offset="1"
+         id="stop3775" />
+    </linearGradient>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect2991"
+       is_visible="true" />
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect2991-7"
+       is_visible="true" />
+    <filter
+       id="filter3833"
+       inkscape:label="Drop shadow"
+       width="1.0477793"
+       height="1.2339479"
+       x="-0.019840569"
+       y="-0.097155925">
+      <feGaussianBlur
+         id="feGaussianBlur3835"
+         in="SourceAlpha"
+         stdDeviation="2"
+         result="blur" />
+      <feColorMatrix
+         id="feColorMatrix3837"
+         result="bluralpha"
+         type="matrix"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.5 0 " />
+      <feOffset
+         id="feOffset3839"
+         in="bluralpha"
+         dx="4"
+         dy="4"
+         result="offsetBlur" />
+      <feMerge
+         id="feMerge3841">
+        <feMergeNode
+           id="feMergeNode3843"
+           in="offsetBlur" />
+        <feMergeNode
+           id="feMergeNode3845"
+           in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter
+       id="filter3847"
+       inkscape:label="Drop shadow"
+       width="1.0372675"
+       height="1.1339077"
+       x="-0.013153236"
+       y="-0.047261538">
+      <feGaussianBlur
+         id="feGaussianBlur3849"
+         in="SourceAlpha"
+         stdDeviation="2"
+         result="blur" />
+      <feColorMatrix
+         id="feColorMatrix3851"
+         result="bluralpha"
+         type="matrix"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.5 0 " />
+      <feOffset
+         id="feOffset3853"
+         in="bluralpha"
+         dx="4"
+         dy="4"
+         result="offsetBlur" />
+      <feMerge
+         id="feMerge3855">
+        <feMergeNode
+           id="feMergeNode3857"
+           in="offsetBlur" />
+        <feMergeNode
+           id="feMergeNode3859"
+           in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3771"
+       id="linearGradient3777"
+       x1="64.577461"
+       y1="171.71744"
+       x2="568.51489"
+       y2="171.71744"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3771"
+       id="linearGradient3787"
+       x1="123.3606"
+       y1="158.11037"
+       x2="656.0144"
+       y2="158.11037"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.52"
+     inkscape:cx="269.24603"
+     inkscape:cy="42.460317"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:snap-smooth-nodes="false"
+     inkscape:window-width="1560"
+     inkscape:window-height="1020"
+     inkscape:window-x="2565"
+     inkscape:window-y="193"
+     inkscape:window-maximized="0"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:snap-grids="false"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050">
+    <inkscape:grid
+       type="xygrid"
+       id="grid3044"
+       empspacing="5"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true"
+       originx="0"
+       originy="0"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-33.037121,-107.0994)">
+    <path
+       style="font-size:125px;line-height:1.25;font-family:'URW Gothic L';-inkscape-font-specification:'URW Gothic L';letter-spacing:0px;word-spacing:0px;fill:url(#linearGradient3787);filter:url(#filter3847)"
+       d="m 212.03705,111.52528 h 12.45117 l 52.00195,77.20948 v 0 -77.20948 h 9.27735 v 92.77344 h -9.27735 l -55.17578,-81.90918 v 0 81.90918 h -9.27734 z m 36.86523,-7.32421 v 0 z m 0,100.09765 v 0 z m -46.26465,-94.23828 v 0 z m 101.80664,94.23828 v -92.77344 h 27.03858 q 24.78027,0 38.14697,13.73291 13.42774,13.67188 13.42774,33.02002 0,17.82227 -13.24463,31.92139 -13.1836,14.09912 -40.83252,14.09912 z m 9.27735,-8.36182 h 14.09912 q 26.00098,0 35.94971,-11.53564 10.00976,-11.53564 10.00976,-25.87891 0,-16.60156 -11.04736,-27.58789 -10.98633,-11.04736 -33.99658,-11.04736 h -15.01465 z m 24.4751,-91.73583 v 0 z m -43.02979,5.85937 v 0 z m 164.79492,31.12793 q 0,10.62012 -7.38525,19.104 -7.32422,8.48389 -20.08057,9.21631 l 26.00098,34.79004 h -11.53565 l -31.37207,-42.11426 10.13184,-0.24414 q 13.30566,-0.36621 19.104,-6.34765 5.85938,-5.98145 5.85938,-14.4043 0,-7.93457 -5.92041,-14.5874 -5.92041,-6.71387 -21.30127,-6.71387 h -17.21191 v 84.41162 h -9.27735 v -92.77344 h 23.62061 q 12.14599,0 18.73779,2.01416 11.35254,3.60108 16.78467,12.75635 3.84521,6.83594 3.84521,14.89258 z m -38.63525,-36.9873 v 0 z m 4.45557,100.09765 v 0 z m -37.59766,-94.23828 v 0 z m 81.23779,48.58398 q 0,-20.62988 14.34326,-34.60693 14.4043,-13.97705 34.72901,-13.97705 19.89746,0 34.48486,14.03809 14.5874,14.03808 14.5874,33.81347 0,19.47022 -14.5874,33.69141 -14.5874,14.16016 -34.48486,14.16016 -20.32471,0 -34.72901,-14.03809 -14.34326,-14.09912 -14.34326,-33.08106 z m 9.27735,-0.12207 q 0,15.68604 11.65771,27.28272 11.65772,11.59668 28.13721,11.59668 16.41845,0 28.07617,-11.53565 11.71875,-11.59668 11.71875,-27.9541 0,-16.29638 -12.08496,-27.89306 -12.02393,-11.59668 -27.70996,-11.59668 -16.47949,0 -28.13721,11.77978 -11.65771,11.71875 -11.65771,28.32031 z m 39.79492,-54.32128 v 0 z"
+       id="text2985"
+       aria-label="NDRO" />
+    <g
+       id="g3036"
+       style="fill:none;stroke:#de8787;filter:url(#filter3833)"
+       inkscape:export-filename="C:\Users\cmaracchion.ANDROCS\Desktop\ANDRO_logo_altCDM(white).png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="translate(0,-6)">
+      <path
+         sodipodi:nodetypes="ccsaccacaccacc"
+         inkscape:connector-curvature="0"
+         inkscape:original-d="m 563.51492,222.00816 -46.15308,-0.0454 -294.11012,-0.0453 c -7.98899,-0.001 -16.4378,0.37635 -23.40348,-3.30481 -2.73794,-1.44693 -4.16187,-2.88295 -6.25574,-6.86843 L 157.50694,127.9219 c -1.148,-2.58915 -1.82898,-4.73438 -3.78573,-6.12367 -0.63696,-0.45224 -2.28821,-0.50621 -2.28821,-0.50621 0,0 -1.25443,0.21613 -1.73111,0.59745 -1.87397,1.49908 -2.63773,3.53452 -3.78574,6.12367 l -36.08556,83.82232 c -2.09387,3.98548 -3.56672,5.33248 -6.25574,6.86843 -4.678986,2.6726 -7.835038,3.29218 -15.824023,3.30481 -16.571254,0.0208 -1.602137,0.055 -18.173364,0.0907"
+         inkscape:path-effect="#path-effect2991-7"
+         id="path2989-4"
+         d="m 563.51492,222.00816 c -15.38436,-0.0169 -30.76872,-0.032 -46.15308,-0.0454 -98.03668,-0.0854 -196.07342,-0.1005 -294.11012,-0.0453 -3.98812,0.002 -7.98252,0.0825 -11.95981,-0.21115 -3.97728,-0.29369 -8.02604,-1.03821 -11.44367,-3.09366 -2.6915,-1.61874 -4.8948,-4.03782 -6.25574,-6.86843 L 157.50694,127.9219 c -0.48248,-1.12073 -0.92988,-2.25819 -1.47815,-3.34825 -0.54826,-1.09006 -1.25371,-2.16045 -2.30758,-2.77542 -0.68567,-0.40011 -1.49775,-0.57977 -2.28821,-0.50621 -0.61185,0.0671 -1.20809,0.27292 -1.73111,0.59745 -1.03541,0.64247 -1.74159,1.70101 -2.29681,2.78571 -0.55522,1.0847 -1.0071,2.21873 -1.48893,3.33796 l -36.08556,83.82232 c -1.3707,2.82467 -3.57105,5.24053 -6.25574,6.86843 -4.66249,2.82717 -10.373327,3.15786 -15.824023,3.30481 -6.05615,0.16327 -12.115886,0.19351 -18.173364,0.0907"
+         style="fill:none;stroke:url(#linearGradient3777);stroke-width:10;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:0.94117647000000004;stroke-dasharray:none"
+         inkscape:export-filename="E:\WorkDocs\ANDROArt\Logo\ANDROretro\ANDRO_logo(LtGray).png"
+         inkscape:export-xdpi="300"
+         inkscape:export-ydpi="300" />
+    </g>
+  </g>
+</svg>
